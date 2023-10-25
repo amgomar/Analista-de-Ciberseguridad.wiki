@@ -66,7 +66,17 @@
    * Atribución del Ataque
    * Marco MITRE ATT&CK
 
-* 6.2 La cadena de Eliminación CibernÉtica
+* 6.2 La cadena de Eliminación Cibernética
+   * Pasos de la Cadena de eliminación Cibernetica
+   * Reconocimiento
+   * Armamentización 
+   * Entrega
+   * Explotación 
+   * Instalación
+   * Comando y Control
+   * Acciones sobre Objetivos
+   
+
 
 * 6.3 El modelo de diamante del Análisis de Intrusiones
 
@@ -353,7 +363,48 @@ Laboratorio practico Recopilación de Información del Sistema Después de un In
 
 [6.1.12 Lab - Recopilación de Información del Sistema Después de un Incidente.odt](https://github.com/amgomar/Analista-de-Ciberseguridad/files/13164418/6.1.12.Lab.-.Recopilacion.de.Informacion.del.Sistema.Despues.de.un.Incidente.odt)
 
+
+
+
 ## 6.2 La cadena de Eliminación Cibernética
+
+   * Pasos de la Cadena de eliminación Cibernetica
+   * Reconocimiento
+   * Armamentización 
+   * Entrega
+   * Explotación 
+   * Instalación
+   * Comando y Control
+   * Acciones sobre Objetivos
+
+   ### Pasos de la Cadena de eliminación Cibernetica
+
+
+   ### Reconocimiento  
+
+
+   ### Armamentización 
+
+
+   ### Entrega
+
+
+   ### Explotación 
+
+
+   ### Instalación
+
+
+   ### Comando y Control
+
+
+
+   ### Acciones sobre Objetivos
+
+
+
+
+
 
 ## 6.3 El modelo de diamante del Análisis de Intrusiones
 
