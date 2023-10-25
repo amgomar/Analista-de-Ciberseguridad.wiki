@@ -337,13 +337,21 @@ Para ver la info almacenada del report.txt  --> cat report.txt | less
 Otros regiistros que debemos ver y guardar son :  
 * Registro de Autentificación -> `cat /var/log/auth.log | less`
 * Registro btmp -> muestra los intentos de inicio de sesión fallidos.-> `last -f /var/log/btmp `
-* Registro wtmp
+* Registro wtmp -> muestra quien esta conectado actuialmente al sistema -> `last -f /var/log/wtmp `
 
 pare ello ejecutar los siguientes comandos:
-
+```
 cat /var/log/auth.log | less
-last -f /var/log/btmp 
+last -f /var/log/btmp
+last -f /var/log/wtmp 
+```
+ejemplo: 
 
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/cfa6609c-a6ae-4d63-9bfd-2bf566bc6c91)
+
+Laboratorio practico Recopilación de Información del Sistema Después de un Incidente
+
+[6.1.12 Lab - Recopilación de Información del Sistema Después de un Incidente.odt](https://github.com/amgomar/Analista-de-Ciberseguridad/files/13164418/6.1.12.Lab.-.Recopilacion.de.Informacion.del.Sistema.Despues.de.un.Incidente.odt)
 
 ## 6.2 La cadena de Eliminación Cibernética
 
