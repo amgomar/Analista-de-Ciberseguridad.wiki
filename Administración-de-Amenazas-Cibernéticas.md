@@ -161,16 +161,16 @@
 #  6 ANALISIS FORENSE Y ATRIBUCIÓN DEL ATAQUE 
 ***
 
-6.1 Manejo de evidencia y atribución del Ataque
+## 6.1 Manejo de evidencia y atribución del Ataque
 
-   * Informática Forense Digital
-   * Proceso Forense Digital
-   * Tipos de Evidencia
-   * Orden de Recolección de las evidencias
-   * Cadena de Custodia
-   * Integridad y preservación de los Datos
-   * Atribución del Ataque
-   * Marco MITRE ATT&CK
+  ###  Informática Forense Digital
+  ###  Proceso Forense Digital
+  ###  Tipos de Evidencia
+  ###  Orden de Recolección de las evidencias
+  ###  Cadena de Custodia
+  ###  Integridad y preservación de los Datos
+  ###  Atribución del Ataque
+  ###  Marco MITRE ATT&CK
 
 6.2 La cadena de Eliminación Cibernética
 
