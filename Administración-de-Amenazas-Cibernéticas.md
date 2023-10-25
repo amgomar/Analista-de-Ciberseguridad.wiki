@@ -243,27 +243,117 @@ Deben registrarse detalles de los sistemas desde los que se recopiló la evidenc
 
   ###  Cadena de Custodia
 
+Aunque es posible que la evidencia se haya recopilado de fuentes que respaldan la atribución del delito a un individuo acusado, puede cuestionarse la veracidad de las pruebas aduciendo que podrían haberse alterado o fabricado después de la recopilación. Para contrarrestar este argumento, debe definirse y respetarse una rigurosa cadena de custodia.
+
+La cadena de custodia implica la recolección, el manejo y el almacenamiento seguro de la evidencia. Deben mantenerse registros detallados de lo siguiente:
+
+        CADENA DE CUSTODIA 
+
+    • ¿Quién descubrió y recopiló la evidencia?
+    • Todos los detalles sobre el manejo de la evidencia, incluidos momentos, lugares y personal involucrado.
+    • ¿Quién era el responsable principal de la evidencia, cuándo se le asignó la responsabilidad y cuándo 
+      cambió la custodia?
+    • Quién tiene acceso físico a la evidencia mientras está almacenada. El acceso debe limitarse solamente al 
+     personal esencial.
+
+
 
   ###  Integridad y preservación de los Datos
 
 
+Al recopilar datos, es importante que:
+ 
+ * se conserven en su estado original. 
+
+ * La marca de hora de los archivos debe conservarse. 
+
+ * debe copiarse la evidencia original y los análisis deben realizarse solamente en las copias del original. Esto permite evitar la pérdida o modificación accidental de las pruebas. Dado que las marcas de hora pueden formar parte de la evidencia, se debe evitar abrir archivos desde el medio original.
+
+ * Deberá registrarse el proceso utilizado para crear copias de la evidencia que se utiliza en la investigación. 
+
+ * Siempre que sea posible, las copias deben ser copias directas de nivel de bit de los volúmenes de almacenamiento originales. 
+
+ *  Debería ser posible comparar la imagen del disco archivado y la imagen del disco investigada para identificar si se ha manipulado el contenido del disco investigado. Por esta razón, es importante archivar y proteger el disco original para mantenerlo en su condición original, sin alteraciones.
+
+La memoria volátil podría contener evidencia forense, por lo que deben utilizarse herramientas especiales para preservar dicha evidencia antes de que el dispositivo se apague y las pruebas se pierdan. Los usuarios no deben desconectar, desenchufar ni apagar máquinas infectadas, a menos que el personal de seguridad lo indique explícitamente.
+
+El seguimiento de estos procesos garantizará que se conserven todas las pruebas de conducta ilícita y que se puedan identificar indicadores de avenencia.
+
+
   ###  Atribución del Ataque
 
+Después de que se ha evaluado el nivel del ciberataque y se ha recopilado y preservado la evidencia, **el equipo de respuesta ante los incidentes** puede comenzar a identificar el origen del ataque.
 
+La atribución de una amenaza hace referencia a la acción de determinar a la persona, organización o nación responsable de una intrusión o ataque exitosos.
+
+En las investigaciones con base en evidencias, **el equipo de respuesta ante los incidentes** correlaciona las tácticas, las técnicas y los procedimientos (TTP, Tactics, Techniques and Procedures) empleados en el incidente con los de otros ataques conocidos. 
+
+Los ciberdelincuentes, tienen características específicas que se repiten en la mayoría de sus delitos. Las fuentes de inteligencia de amenazas pueden ayudar a relacionar las TTP identificadas por una investigación con fuentes conocidas de ataques similares.
+
+Para las amenazas internas, la administración de activos desempeña un papel fundamental. Descubrir los dispositivos desde donde se inició un ataque puede llevar directamente al agente de amenaza. Las direcciones IP, las direcciones MAC y los registros de DHCP pueden ayudar a rastrear las direcciones usadas en el ataque hasta llegar a un dispositivo específico. Los registros de AAA son muy útiles en este sentido, ya que detallan quién tuvo acceso a los recursos de red, en qué momento lo hizo y qué recursos eran.
 
   ###  Marco MITRE ATT&CK
 
+https://attack.mitre.org/
+
+* permite detectar tácticas, técnicas y procedimientos del atacante como parte de la defensa de amenazas y la atribución de ataques.** 
+
+Esto se hace mapeando los pasos de un ataque a una matriz de tácticas generalizadas y describiendo las técnicas que se utilizan en cada táctica.
+
+* **Las tácticas consisten en los objetivos técnicos** que un atacante debe lograr para ejecutar un ataque** 
+
+* **las técnicas son los medios por los que se realizan las tácticas**.
+
+* **los procedimientos son las acciones específicas** tomadas por los actores de amenazas en las técnicas identificadas. **Los procedimientos son el uso documentado de técnicas** en el mundo real por parte de los actores de amenazas.
+
+El marco MITRE ATT&CK es una base de conocimiento global sobre el comportamiento de los actores de amenazas. Se basa en la observación y el análisis de ataques en el mundo real con el propósito de describir el comportamiento del atacante, no el ataque en sí. Está diseñado para permitir el intercambio automatizado de información mediante la definición de estructuras de datos para el intercambio de información entre su comunidad de usuarios y MITRE.
+
+La figura muestra un análisis de una explotación de ransomware de la excelente caja de arena en línea ANY.RUN. Las columnas muestran las tácticas de matriz de ataque empresarial, con las técnicas que utiliza el malware dispuestas debajo de las columnas. Al hacer clic en la técnica, se enumeran los detalles de los procedimientos que utiliza la instancia específica de malware con una definición, explicación y ejemplos de la técnica.
+
+## Laboratorio - Recolección de Información del Sistema Después de un Incidente
+
+Extracción de evidencias de una máquina
+
+1 Creamos un archivo para guardar evidencias de todos los datos extraídos de la máquina investigada:
+```
+Recopilación de Información volatil de la RAM del sistema comprometido 
+
+* Inicio reporte Fecha y hora del analisis -> Date 
+* System Information -> uname -a 
+* Network Interfaces -> ifconfig
+* Processes -> ps -au
+* Routing Table -> route -n 
+* Fin reporte Fecha y hora del analisis -> Date 
+```
+
+Ejemplo :
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/03d31057-891c-4051-b9da-10453ceb850e)
+
+Para ver la info almacenada del report.txt  --> cat report.txt | less
+
+2 Analizar los diferentes archivos del registro y apreder su importancia. 
+
+Otros regiistros que debemos ver y guardar son :  
+* Registro de Autentificación -> `cat /var/log/auth.log | less`
+* Registro btmp -> muestra los intentos de inicio de sesión fallidos.-> `last -f /var/log/btmp `
+* Registro wtmp
+
+pare ello ejecutar los siguientes comandos:
+
+cat /var/log/auth.log | less
+last -f /var/log/btmp 
 
 
-6.2 La cadena de Eliminación Cibernética
+## 6.2 La cadena de Eliminación Cibernética
 
-6.3 El modelo de diamante del Análisis de Intrusiones
+## 6.3 El modelo de diamante del Análisis de Intrusiones
 
-6.4 Respuesta ante desastres
+## 6.4 Respuesta ante desastres
 
-6.5 Recuperación ante desastres
+## 6.5 Recuperación ante desastres
 
-6.6 Resumen y Test
+## 6.6 Resumen y Test
 
 Pregunta 1 ci¿Qué técnica involucra la evaluación y extracción de información relevante de la información recolectada? Examen
 
