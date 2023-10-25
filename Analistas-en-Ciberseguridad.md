@@ -2,7 +2,7 @@ Welcome to the Analista-de-Ciberseguridad wiki!
 
 Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios para ser Analista en Ciberseguridad. Ruta 
 
-## Índice de contenidos
+# Índice de contenidos
 ***
 
 
