@@ -75,10 +75,12 @@
    * Instalación
    * Comando y Control
    * Acciones sobre Objetivos
-   
-
 
 * 6.3 El modelo de diamante del Análisis de Intrusiones
+   * Descripción general del modelo de diamante
+   * Como desplazarse por modelo de diamante
+   * El modelo de diamante y la Cadena de Eliminación Cibernetica
+   * Laboratorio Análisis del Ataque
 
 * 6.4 Respuesta ante desastres
 
@@ -87,7 +89,9 @@
 * 6.6 Resumen y Test
 
 
+7 ENLACES DE INTERES 
 
+8 LABORATORIS DE PRÁCTICA
 
 
 
@@ -405,7 +409,6 @@ Laboratorio practico Recopilación de Información del Sistema Después de un In
 
 
 
-
 ## 6.3 El modelo de diamante del Análisis de Intrusiones
 
 ## 6.4 Respuesta ante desastres
@@ -435,3 +438,13 @@ Es¿Qué tipo de evidencia es evidencia circunstancial que, en combinación con 
 Pregunta 4¿Qué tipo de evidencia está en su estado original? LA mejor evidencia  
 son las que se encuentran en su estado original. 
 
+
+
+##  7 Enlaces de interés 
+
+https://attack.mitre.org/
+
+
+##  8 Laboratorios de práctica
+
+[6.1.12 Lab - Recopilación de Información del Sistema Después de un Incidente.odt](https://github.com/amgomar/Analista-de-Ciberseguridad/files/13164418/6.1.12.Lab.-.Recopilacion.de.Informacion.del.Sistema.Despues.de.un.Incidente.odt)
