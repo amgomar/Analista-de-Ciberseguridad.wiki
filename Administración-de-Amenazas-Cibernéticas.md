@@ -83,6 +83,17 @@
    * Laboratorio Análisis del Ataque
 
 * 6.4 Respuesta ante desastres
+   * Establecer una Capacidad de Respuesta a Incidentes
+   * Partes Interesadas en la Respuesta a Incidentes
+   * Ciclo de Vida de Respuesta a Incidentes del NIST
+   * Preparación
+   * Detección y Análisis
+   * Contención, Erradicación y Recuperación
+   * Actividades Posteriores al Incidente
+   * Recolección y Retención de Datos de Incidentes
+   * Requisitos de Informes e Intercambio de Información
+   * Laboratorio - Manejo de Incidentes
+
 
 * 6.5 Recuperación ante desastres
 
@@ -91,9 +102,13 @@
 
 7 ENLACES DE INTERES 
 
-8 LABORATORIS DE PRÁCTICA
 
+8 LABORATORIOS DE PRÁCTICA
 
+* Laboratorio - Recopilación de Información del Sistema Después de un Incidente
+* Laboratorio - Análisis del Ataque
+* Laboratorio - Manejo de Incidentes
+* Laboratorio - Recomendar Medidas de Recuperación tras un Desastre
 
 
 
@@ -440,11 +455,11 @@ son las que se encuentran en su estado original.
 
 
 
-##  7 Enlaces de interés 
+#  7 Enlaces de interés 
 
 https://attack.mitre.org/
 
 
-##  8 Laboratorios de práctica
+#  8 Laboratorios de práctica
 
 [6.1.12 Lab - Recopilación de Información del Sistema Después de un Incidente.odt](https://github.com/amgomar/Analista-de-Ciberseguridad/files/13164418/6.1.12.Lab.-.Recopilacion.de.Informacion.del.Sistema.Despues.de.un.Incidente.odt)
