@@ -66,7 +66,7 @@
    * Atribución del Ataque
    * Marco MITRE ATT&CK
 
-* 6.2 La cadena de Eliminación Cibernética
+* 6.2 The Cyber Kill Chain /  La cadena de Eliminación Cibernética
    * Pasos de la Cadena de eliminación Cibernetica
    * Reconocimiento
    * Armamentización 
@@ -385,7 +385,7 @@ Laboratorio practico Recopilación de Información del Sistema Después de un In
 
 
 
-## 6.2 La cadena de Eliminación Cibernética
+## 6.2 the Cyber Kill Chain / La cadena de Eliminación Cibernética
 
    * Pasos de la Cadena de eliminación Cibernetica
    * Reconocimiento
