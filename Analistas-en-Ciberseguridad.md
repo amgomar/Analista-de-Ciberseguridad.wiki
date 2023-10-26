@@ -6,23 +6,23 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
 ***
 
 
-# Introducción a la Ciberseguridad
+# 1 Introducción a la Ciberseguridad
 ***
 
 
-# Conceptos básicos de redes
+# 2 Conceptos básicos de redes
 ***
 
 
-# Dispositivos de Red y Configuración Inicial
+# 3 Dispositivos de Red y Configuración Inicial
 ***
 
 
-# Seguridad en Terminales
+# 4 Seguridad en Terminales
 ***
 
 
-# Defensa de la Red
+# 5 Defensa de la Red
 ***
 
 1 Comprendiendo que es Defensa
@@ -38,10 +38,10 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
 11 Evaluar Alertas
 12 Cuestionario para asimilar conceptos
 
-# Administración de Amenazas Cibernéticas
+# 6 Administración de Amenazas Cibernéticas
 ***
 
 
-# Exanenes de test para repasar todo lo aprendido
+# 7 Exanenes de test para repasar todo lo aprendido
 ***
 
