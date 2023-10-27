@@ -4,6 +4,15 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
 
 # Índice de contenidos
 ***
+* Introducción a la Ciberseguridad
+* Conceptos básicos de redes
+* Dispositivos de Red y Configuración Inicial
+* Seguridad en Terminales
+* Defensa de la Red
+* Administración de Amenazas Cibernéticas
+* Test para repasar todo lo aprendido
+* Gestión de Incidentes de Ciberseguridad
+
 
 
 # 1 Introducción a la Ciberseguridad
@@ -25,18 +34,18 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
 # 5 Defensa de la Red
 ***
 
-1 Comprendiendo que es Defensa
-2 Defensa del sistema y de la Red
-3 Control de Acceso
-4 Listas de control de acceso
-5 Tecnologías de Firewall
-6 Firewalls de política  basados en zonas
-7 Seguridad en la nube
-8 Criptografía
-9 Tecnologías y protocolos
-10 Datos de seguridad de red
-11 Evaluar Alertas
-12 Cuestionario para asimilar conceptos
+* 1 Comprendiendo que es Defensa
+* 2 Defensa del sistema y de la Red
+* 3 Control de Acceso
+* 4 Listas de control de acceso
+* 5 Tecnologías de Firewall
+* 6 Firewalls de política  basados en zonas
+* 7 Seguridad en la nube
+* 8 Criptografía
+* 9 Tecnologías y protocolos
+* 10 Datos de seguridad de red
+* 11 Evaluar Alertas
+* 12 Cuestionario para asimilar conceptos
 
 # 6 Administración de Amenazas Cibernéticas
 ***
@@ -80,13 +89,13 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
 
 16 Fase 6. Post-Incidente --> las lecciones aprendidas.
 
-17 Fase 7. Prevención --> Establecer políticas ( 
+17 Fase 7. Prevención --> Establecer políticas: (de seguridad en el dominio -- de seguridad en la red -- Actuaciones en los antispam --  Realización de copias de seguridad)
 
 18 Notificación e intercambio de información con el CERT de referencia
 
 19 LUCIA (Listado Unificado de Coordinación de Incidentes y Amenazas) herramienta de gestión de tickets que permite al organismo del ámbito de aplicación del ENS gestionar cada uno de sus ciberincidentes, --> etapa de seguimiento  
 
-20 Tickets y su clasificación -> 4 tipos de ticket ( de seguridad en el dominio -- de seguridad en la red -- Actuaciones en los antispam --  Realización de copias de seguridad  
+20 Tickets y su clasificación -> 4 tipos de ticket 
 
 21 Gestión de tickets -> Ciclo de vida de un ticket - Fechas de los tickets - Gestión de incidentes SAT - Gestión de incidentes en instancias de LUCIA - notificación de incidentes a otros organismos,
 
