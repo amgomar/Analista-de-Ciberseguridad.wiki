@@ -28,17 +28,69 @@
 
 ##  1 Gestión de Riesgos _ Conceptos generales 
    * 1.1 Riesgos
+
       *¿Por qué nos debe preocupar la Gestión de Riesgos?
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/8fa47326-9f18-41cd-acfc-0f8babde76ef)
+
       * ¿Qué aporta la Gestión de Riesgos? --> Analizar - Gestionar - Tratar el Riesgo
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/5606b857-3591-4c3d-a57d-3eba3803cf75)
+
       * La Gestión del Riesgos como Proceso
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/6cc3306d-424d-4b6d-9447-9c1b43b8ab74)
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/8162bcd6-9066-4a73-abf3-4c9952dd7ca2)
+
       * ¿Qué entendemos por riesgo? Riesgo = Incertidumbre 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/fd00579c-fce5-441f-9d9c-c8523d33696e)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/9483a18a-1523-4905-98a1-1bfb63d467a5)
+
    * 1.2 ¿Cómo percibimos el riesgo?
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/a093bc82-15d3-4df3-91df-4bb8478c6616)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/63f4b3dc-7174-4d82-b8e8-49b8bf7ba913)
+
+
+
    * 1.3 Propiedad del Riesgo --> El propietario del Riesgo = toma las decisiones (es tema de negocio, no es decision tecnica)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/5499b9ba-f36c-435f-b94b-026b16045bef)
+
    * 1.4 Sistemas de información --> conjunto elementos de informatica y comunicaciones que desplegamos para almacenar, tratar y distribuir datos electrónicos
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/244fd1de-bf2a-41f4-b462-c86a5127f30d)
+
+
    * 1.5 Seguridad TIC --> Capacidad de las redes o servicios de los Sistemas de Informacion de Resistir, con un determinado nivle de confianza, los accidentes o acciones ilicitas que comprometan: la Triada CID + A de los Datos (almacenados o en transito) y los servicios que dichas redes ofrecen o hacen accesibles
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/9b229a72-c7f6-4967-91c1-2e6a932f1a76)
+
+
    * 1.6 Resilencia --> Es la Capacidad de los sistemas para seguir operando pese a estar sometidos a un Ataque (capacidad para restaurar funciones esenciales y Resistir para ofrecer un servicio minimo)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/e4bc9cec-5f7a-4f0a-94dc-208513129045)
+
+* 1.6 Puntos de vista sobre la Seguridad TIC 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/98be0f8a-f29e-4d61-b4e2-85e7ebfd2783)
+
+
    * 1.8 El contexto de la organizacion sobre el Riesgo ---> ¿En que medida puede afectar un incidente a las partes interesadas y como van a reaccionar a estas? Proveedores - Contratistas - Aseguradores - Reguladoras - Medioa - Comunidad - Clientes
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/d6a674cb-9b3b-436c-9b69-6f0630ed7542)
+
    * 1.9 Objetivos de la Seguridad TIC Proteger la triada CID + A + T
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/2f871902-bb79-4c86-92fb-211f6aff872b)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/971afd3c-984c-4790-9075-c77f026480a6)
+
+
+
    * 1.10 Asegurar todos los niveles --> Información - Procesos - Aplicaciones - Hardware/Software - Comunicaciones - Instalaciones - Personal)
    * 1.11 Proceso de Gestión de Riesgo --> Proyecto de Gestion de Riesgo (metodo Magerit) - Plan de Seguridad (tratamiento)
 
