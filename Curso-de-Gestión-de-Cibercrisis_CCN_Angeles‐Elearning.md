@@ -39,10 +39,18 @@ https://angeles.ccn-cert.cni.es/es/oferta-formativa#sppb-modal-1697535563492
       * Control permanente de la superficie de exposición (simulacros)
       * Gestión adecuada de grupos de interés: Internos, Externos y Medios de comunicación -->  ( Desarrollar Mapa de Stakeholders)
    * 3 Respuesta 
-      * 
-      * 
+      * Diagnostico inicial y escenarios
+         * llevar a cabo un diagnostico de lo que está sucediendo
+         * Notificación al CERT
+      * Coordinación  -> toma de decisiones y tareas de comunicacion figura portavos del comité. Actuacion operativa (figura RSI)..
+      * Iniciativa y proactividad  --> Reaccionar con proactividad         
    * 4 Comunicación 
+      * Discurso unificado y fuente oficial de información --> lo mejor es a través de la propia organización
+      * Transparencia , empatía y asunción de responsabilidades --> proteger la reputación
+      * Puesta en valor de las acciones adoptadas 
    * 5 Cierre
+      * Puesta en valor de las acciones adoptadas --> 
+      * Implementacion de lecciones aprendidas
 * Buenas prácticas en la gestión de cibercrisis
 * Evaluación
 
