@@ -1,17 +1,17 @@
 Welcome to the Analista-de-Ciberseguridad wiki!
 
-Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios para ser Analista en Ciberseguridad. Ruta 
+Esta wiki contiene la Ruta de Aprendizaje pasar ser  Analista en Ciberseguridad. 
 
 # Índice de contenidos
 ***
-* Introducción a la Ciberseguridad
-* Conceptos básicos de redes
-* Dispositivos de Red y Configuración Inicial
-* Seguridad en Terminales
-* Defensa de la Red
-* Administración de Amenazas Cibernéticas
-* Test para repasar todo lo aprendido
-* Gestión de Incidentes de Ciberseguridad
+* 1 Introducción a la Ciberseguridad
+* 2 Conceptos básicos de redes
+* 3 Dispositivos de Red y Configuración Inicial
+* 4 Seguridad en Terminales
+* 5 Defensa de la Red
+* 6 Administración de Amenazas Cibernéticas
+* 7 Gestión de Incidentes de Ciberseguridad
+* 8 Análisis y Gestión de Riesgos de los Sistemas de Información metodología Magerit-ENS
 
 
 
@@ -50,11 +50,7 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
 # 6 Administración de Amenazas Cibernéticas
 ***
 
-
-# 7 Exanenes de test para repasar todo lo aprendido
-***
-
-# 8 Gestión de Incidentes de Ciberseguridad
+# 7 Gestión de Incidentes de Ciberseguridad
 
 1 Bienvenida y objetivos --> Gestión de Ciberincidentes ENS
 
@@ -130,7 +126,12 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
 36 Conclusión
 
 
-# 8 Análisis y Gestión de Riesgos --> Magerit | Pilar
+
+
+
+***
+
+# 7 Análisis y Gestión de Riesgos --> Magerit | Pilar
 
 * 1 Gestión de Riesgos --> Conceptos generales 
    * 1.1 Riesgos
