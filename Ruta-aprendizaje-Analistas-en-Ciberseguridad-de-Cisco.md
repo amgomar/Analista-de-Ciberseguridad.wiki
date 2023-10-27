@@ -110,7 +110,7 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 
 # 6 Administración de Amenazas Cibernéticas
 ***
-## Índice
+
 
 ### 1 Gestión y Cumplimient0
 
@@ -119,7 +119,7 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 * 1.2 La Ética en Ciberseguridad
 * 1.3 Marco de Trabajo para la administración de la seguridad de TI
 
-### 2 PRUEBAS DE SEGURIDAD DE LA RED
+### 2 Pruebas de seguridad de la red
 
 * 2.0 Introducción
 * 2.1 Evaluación de seguridad
@@ -127,7 +127,7 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 * 2.3 Herramientas de pruebas de seguridad de la Redacción
 * 2.4 Pruebas de penetración
 
-### 3  INTELIGENCIA CONTRA AMENAZAS
+### 3  Inteligencia contra amenazas
 
 * 3.0 Introducción
 * 3.1 Fuentes de información
@@ -140,7 +140,7 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 * 4.2 Sistema común de puntuación de Vulnerabilidades CVSS
 * 4.3 Administración segura de dispositivos
 
-### 5 ADMINISTRACIÓN DE RIESGOS Y CONTROLES  DE SEGURIDAD
+### 5 Administracion de Riesgos y Controles de Seguridad
 
 * 5.0 Introducción
 * 5.1 Administración de Riesgos
@@ -148,8 +148,8 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 * 5.3 Controles de Seguridad
 * 5.4 Resumen
 
-### 6 ANALISIS FORENSE Y ATRIBUCIÓN DEL ATAQUE 
-* 6.1 Manejo de evidencia y atribución del Ataque
+### 6 Análisis Forense y Atribución del Ataque
+ * 6.1 Manejo de evidencia y atribución del Ataque
    * Informática Forense Digital
    * Proceso Forense Digital
    * Tipos de Evidencia
