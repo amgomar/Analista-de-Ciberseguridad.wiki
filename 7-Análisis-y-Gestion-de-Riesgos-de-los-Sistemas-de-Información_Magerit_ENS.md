@@ -26,7 +26,7 @@
    * 2.9 Salvaguardas
    * 2.10 Alcance y profundidad
 
-##  1 Gestión de Riesgos --> Conceptos generales 
+##  1 Gestión de Riesgos _ Conceptos generales 
    * 1.1 Riesgos
       *¿Por qué nos debe preocupar la Gestión de Riesgos?
       * ¿Qué aporta la Gestión de Riesgos? --> Analizar - Gestionar - Tratar el Riesgo
@@ -126,7 +126,7 @@
 
 
 
-### 3 Tratamiento del Riesgo 
+## 3 Tratamiento del Riesgo 
 
    *
    *
