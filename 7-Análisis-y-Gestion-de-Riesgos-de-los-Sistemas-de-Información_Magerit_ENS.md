@@ -1,4 +1,4 @@
-# 7 Análisis y Gestión de Riesgos --> Magerit | Pilar
+
 
 ##  1 Gestión de Riesgos --> Conceptos generales 
    * 1.1 Riesgos
