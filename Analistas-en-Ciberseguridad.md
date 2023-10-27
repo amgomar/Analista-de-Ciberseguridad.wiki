@@ -198,18 +198,37 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
          * Mide nuestra vulnerabilidad frente al ataque --> Agravantes y Atenuantes 
 
    * 2.7 Vulnerabilidades
-      *
-      *
-      *
-      *
+      * Definición 
+      * Incidente _ amenaza x vulnerabilidad
 
-   * 2.8 Indicador de impacto y Riesgo
-
+   * 2.8 Indicador de impacto y Riesgo --> mide lo que puede pasar
+      * Formula de Magerit --> 
+      * Estimación cuantitativa --> Tabla estimación entre el impacto y la probabilidad
+      * Calculo de los indicadores de impacto y riesgo --> valores acumulados (interesan a los técnicos) y valores repercutidos (interesa a los gestores)
+      * 
 
    * 2.9 Salvaguardas
-
+      * Definición 
+      * Madurez --> sirve para evaluar la calidad de las medidas de protección desplegadas 
+      * Evaluación  --> tabla que mide la eficacia (escala %) - Nivel (NA-L0-L1-L2...L5) - Madurez (NA-inexistente,inicial,reproducible,defiunido,gestionadoymedible,optimizado) 
 
    * 2.10 Alcance y profundidad
+      * Delimitación del análisis de riesgos--> alcance y profundidad del análisis ...
+      * Alcance determinado por -->  Dominio de Seguridad, D. Responsabilidad y Objetivo del análisis
+      * Profundidad en dos niveles --> High level (servicios y grandes subsistemas) y Low Level (equipamientos)  
+      * Hay que ser practicos no tro se puede prevenir --> empezar análisis a alto nivel y luego ir bajando a puntos más críticos
+      * Cada cuándo se revisa el análisis --> Ciclos largos(anualmente)= Análisis de riesgos clásico 
+      * Cada cuándo se revisa el análisis --> Ciclos diarios, Reacción rápida, Gestión de crisis = Análisis de riesgos dinámico    
+      * El análisis de riesgo NO es simple ¿Por qué? --> Muchos activos y de muchos tipos, muchas amenazas y muchas salvaguardas.
+         * Lleva tiempo, cuesta diario y no vale una vez y para siempre, 
+      * Metodología de análisis de riesgos 
+   * Resumen y Test
+      * El riesgo es una medida de --> Un daño ponderado por la probabilidad estimada de q ocurra la amnenaza.
+      * Impacto derivado de q se queme un servidor BBDD debemos tener en cuenta --> El coste de la interrupción del servicio más el coste de volver a ponerlo en marcha.
+      * Para realizar un analisis de riesgos lo optimo es --> empezar lor las amenazas más probables y con unas consecuencias notables.
+      * Arbol dependencia donde los Ac superiores dependen de los inferiores es imprescindible --> Valorar los activos superiores  
+
+
 
 
 * Tratamiento del Riesgo 
