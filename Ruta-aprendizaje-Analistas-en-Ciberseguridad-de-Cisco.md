@@ -110,16 +110,16 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 
 # 6 Administración de Amenazas Cibernéticas
 ***
-##  Índice
+## Índice
 
-1 Gestión y Cumplimient0
+### 1 Gestión y Cumplimient0
 
 * 1.0 Introducción
 * 1.1 Gobernanza
 * 1.2 La Ética en Ciberseguridad
 * 1.3 Marco de Trabajo para la administración de la seguridad de TI
 
-2 PRUEBAS DE SEGURIDAD DE LA RED
+### 2 PRUEBAS DE SEGURIDAD DE LA RED
 
 * 2.0 Introducción
 * 2.1 Evaluación de seguridad
@@ -127,20 +127,20 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 * 2.3 Herramientas de pruebas de seguridad de la Redacción
 * 2.4 Pruebas de penetración
 
-3  INTELIGENCIA CONTRA AMENAZAS
+### 3  INTELIGENCIA CONTRA AMENAZAS
 
 * 3.0 Introducción
 * 3.1 Fuentes de información
 * 3.2 Servicios de inteligencia de amenazas
 
-4  Evaluación de vulnerabilidades de terminales
+### 4  Evaluación de vulnerabilidades de terminales
 
 * 4.0 Introducción
 * 4.1 Perfiles de redes y servidores
 * 4.2 Sistema común de puntuación de Vulnerabilidades CVSS
 * 4.3 Administración segura de dispositivos
 
-5 ADMINISTRACIÓN DE RIESGOS Y CONTROLES  DE SEGURIDAD
+### 5 ADMINISTRACIÓN DE RIESGOS Y CONTROLES  DE SEGURIDAD
 
 * 5.0 Introducción
 * 5.1 Administración de Riesgos
@@ -148,7 +148,7 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 * 5.3 Controles de Seguridad
 * 5.4 Resumen
 
-6 ANALISIS FORENSE Y ATRIBUCIÓN DEL ATAQUE 
+### 6 ANALISIS FORENSE Y ATRIBUCIÓN DEL ATAQUE 
 * 6.1 Manejo de evidencia y atribución del Ataque
    * Informática Forense Digital
    * Proceso Forense Digital
@@ -193,10 +193,10 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 * 6.6 Resumen y Test
 
 
-7 ENLACES DE INTERES 
+### 7 ENLACES DE INTERES 
 
 
-8 LABORATORIOS DE PRÁCTICA
+### 8 LABORATORIOS DE PRÁCTICA
 
 * Laboratorio - Recopilación de Información del Sistema Después de un Incidente
 * Laboratorio - Análisis del Ataque
