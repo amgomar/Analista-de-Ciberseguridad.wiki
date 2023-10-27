@@ -132,7 +132,7 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
 
 # 8 Análisis y Gestión de Riesgos --> Magerit | Pilar
 
-* Gestión de Riesgos --> Conceptos generales 
+* 1 Gestión de Riesgos --> Conceptos generales 
    * ¿Por qué nos debe preocupar la Gestión de Riesgos?
    * ¿Qué aporta la Gestión de Riesgos? --> Analizar - Gestionar - Tratar el Riesgo
    * La Gestión del Riesgos como Proceso
@@ -152,31 +152,60 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
    * Conclusiones --> Cuantifica el riesgo y demuestra que esta bajo control y es fundamental para la gestion de la seguridad
 
 
-* Análisis de Riesgos
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
+* 2 Análisis de Riesgos
+
+   * 2.0 Introducción
+      * ¿Cómo gestionar el riesgo de forma eficaz? --> Analizandolo para conocer los posibles problemas 
+      * Estudio de los Riesgos --> Identificar - Analizar - Evaluar
+      * ISO 15408 Common Criteria --> Modelo de conceptos y relaciones de seguridad y evaluación ISO/IEC 15408
+   
+   * 2.2 Elementos de Trabajo     
+ 
+      * Análisis potencial --> definir -->  los Activos --  Valor -- impacto -- Amenaza -- Degradación -- Probabilidad - = Riesgo
+      *  Análisis Residual --> Riesgo que quedad --> tras aplicar las salvaguardas (medidas de protección)
+      * Tipos de Protección --> Medidas Preventivas y A Posteriori 
+ 
+   * 2.3 Resumen --> Magerit = Contexto (ámbito actuación y Responsabilidades) Inventario Activos - Detectar amenazas - Calcular el Riesgo - Elegir medidas de protección y Evaluar las salvaguardas
+
+   * 2.4 Contexto 
+      * Contexto --> Define el marco o escenario en el que trabaja nuestro sistema de información
+      * Nosotros mismos --> Tarea (critica, no se puede proteger lo que no se conoce y Laboriosa) Desglose de actividad-Magerit ( determina como los incidentes en cada activo dañarían a la misión de la organización
+      * Nosotros mismo --> establecer un contrato entre los órganos de gestión y los equipos técnicos --> Que hay que proteger(órgano gestión) y que podría pasar (equipo técnico)
+      *
+
+   * 2.5 Activos
+      * Definición de Activo --> según Magerit- según ISO  - según EBIOS  
+      * Tipos de Activos ---> Esenciales (informacion/datos) - Productivos ( servicios, Hardware, Personal) - de Protección (Aplicaciones/software, Redes de comunicacions , soportes informáticos ..)
+      * Unos dependen de otros (dependencias entre activos)
+      * Acumulación y repercusión  --> Valor acumulado de los activos - 
+      * Valoración ¿Si ocurre un incidente ¿Qué consecuencias tiene en mi organización?
+      * Valoración Cuantitativa --> Valoración de costes en €
+      * Valoración cualitativa --> Cosas intangibles que no tienen precio (Perdida de Reputación, imagen, oportunidades)
+      * Resumen 
+
+   * 2.6 Amenazas
+      * ¿Qué son? Tipos (acidentales o deliberadas)
+      * análisis de amenazas --> Identificación y Cuantificación 
+      * Probabilidad de ocurrencia --> Probabilidad (es muy probables que ocurra) Potencialidad ( Es posible que ocurra) 
+      * Frecuencia (en que puede ocurrir la amenaza)
+      * Modelo ARO (Anual rate of occurrence)
+
+
+
+
+
+
+   * 2.7 Vulnerabilidades
+
+
+   * 2.8 Indicador de impacto y Riesgo
+
+
+   * 2.9 Salvaguardas
+
+
+   * 2.10 Alcance y profundidad
+
 
 * Tratamiento del Riesgo 
 
