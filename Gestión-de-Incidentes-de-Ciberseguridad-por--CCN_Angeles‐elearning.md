@@ -1,4 +1,4 @@
-# 7 Gestión de Incidentes de Ciberseguridad
+
 
 1 Bienvenida y objetivos --> Gestión de Ciberincidentes ENS
 
