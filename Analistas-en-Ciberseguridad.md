@@ -184,19 +184,24 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
       * Resumen 
 
    * 2.6 Amenazas
-      * ¿Qué son? Tipos (acidentales o deliberadas)
+      * ¿Qué son? Tipos (accidentales o deliberadas)
       * análisis de amenazas --> Identificación y Cuantificación 
-      * Probabilidad de ocurrencia --> Probabilidad (es muy probables que ocurra) Potencialidad ( Es posible que ocurra) 
-      * Frecuencia (en que puede ocurrir la amenaza)
-      * Modelo ARO (Anual rate of occurrence)
-
-
-
-
-
+      * Probabilidad de ocurrencia --> 
+         * Probabilidad (es muy probables que ocurra) y Potencialidad ( Es posible que ocurra X de media 1vez/2mese) 
+         * Frecuencia (en que puede ocurrir la amenaza)
+         * Modelo ARO (Anual rate of occurrence)- (Tasa anual de ocurrencia)(tamaño del riesgo / Probabilidad / frecuencia)
+         * Es facil de estimar --> en ataques no deliberados (naturales - industriales - fallos humanos)  Y en Si nos basamos en series historicas (analisis estadistico)
+         * Es difícil de estimar --> En ataques deliberados, en sistemas nuevos ...
+         * Probabilidad de ocurrencia --> conoce a tu enemigo , ¿Es una amenaza natural - industrial - personal?
+         * Consecuencias --> 2 elemento para caracterizar una amenaza es calibrar sus consecuencias. Magerit usa la Degradación
+      * Degradación --> Pérdida de valor de un activo como consecuencia de la materialización de una amenaza Tabla valores(1% sin perjuicio- 10% apreciable- 50% Incrtidumbre - 100% activo destruido
+         * Mide nuestra vulnerabilidad frente al ataque --> Agravantes y Atenuantes 
 
    * 2.7 Vulnerabilidades
-
+      *
+      *
+      *
+      *
 
    * 2.8 Indicador de impacto y Riesgo
 
