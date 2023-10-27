@@ -192,50 +192,6 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 
 ***
 
-# 7 Análisis y Gestión de Riesgos --> Magerit | Pilar
-* 1 Gestión de Riesgos 
-   * 1.0 Conceptos generales 
-   * 1.1 Riesgos
-   * 1.2 ¿Cómo percibimos el riesgo?
-   * 1.3 Propiedad del Riesgo 
-   * 1.4 Sistemas de información 
-   * 1.5 Seguridad TIC
-   * 1.6 Resilencia 
-   * 1.8 El contexto de la organizacion sobre el Riesgo 
-   * 1.9 Objetivos de la Seguridad TIC Proteger la triada CID + A + T
-   * 1.10 Asegurar todos los niveles 
-   * 1.11 Proceso de Gestión de Riesgo
-   * 1.12 Roles y Funciones
-   * 1.13 ISO 31000 
-   * 1.14 Conclusiones
-* 2 Análisis de Riesgos
-   * 2.0 Introducción
-   * 2.2 Elementos de Trabajo     
-   * 2.3 Resumen
-   * 2.4 Contexto 
-   * 2.5 Activos
-   * 2.6 Amenazas
-   * 2.7 Vulnerabilidades
-   * 2.8 Indicador de impacto y Riesgo --> mide lo que puede pasar
-   * 2.9 Salvaguardas
-   * 2.10 Alcance y profundidad
-      
-* Tratamiento del Riesgo 
-
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-   *
-
-
 
 
 
