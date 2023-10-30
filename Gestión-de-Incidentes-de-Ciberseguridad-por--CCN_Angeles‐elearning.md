@@ -245,8 +245,26 @@ Equipos de Respuesta ante Emergencias Informáticas (CERT) de Referencia:
 
 ```
 
-
 ## * 6 Peligrosidad o clasificación de ciberincidentes
+
+No todos los ciberincidentes poseen las mismas características ni la misma peligrosidad, es necesario disponer de una taxonomía de los ciberincidentes, lo que ayudará posteriormente a su análisis, contención y erradicación. 
+
+Los factores que podemos considerar a la hora de establecer criterios de clasificación son, entre otros:
+```
+Factores para establecer criterios de clasificación
+* Tipo de amenaza: código dañino, filtrado de información…
+* Origen de la amenaza: interna o externa.
+* Categoría de seguridad de los sistemas afectados.
+* Perfil de los usuarios afectados.
+* Número y tipo de los sistemas afectados.
+* Impacto en la institución: protección del dato, prestación de servicios, reputación o implicaciones legales.
+* Requerimientos legales o regulatorios.
+```
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/4b939095-56ab-44f3-b36f-5b7bb6e9374a)
+
+
+
+
 
 ## * 7 Impacto potencial --> Niveles de impacto de los ciberincidentes 
 
@@ -256,5 +274,98 @@ Equipos de Respuesta ante Emergencias Informáticas (CERT) de Referencia:
 ## * (CSIRT) -- CCN-CERT Capacidad de Respuesta a Incidentes de Seguridad de la Información del Centro Criptológico Nacional (CCN) - - Servicios esenciales e infraestructuras críticas y estratégicas -- Principales amenazas -- Autoridades competentes  y ámbitos de competencia --  Estructura de la ciberseguridad en el sistema de Seguridad Nacional -- Gobernanza en España - Directiva NIST 
 
 ## * 10 Fases de la gestión de incidentes --> ( Preparación - Identificación - Contención - Mitigación - Recuperación - Post-Incidente)
+
+
+
+## Test evaluación 
+
+1- Posibilidad de que u sistema sufra un inciodente de seguridad y de que la amenaza se materializé.
+Riesgo 
+
+2- Un soc es 
+
+3- Principales ciber amenazas 
+
+4- 
+
+5 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/fb594f6e-42f9-4a2b-9775-70491e073267)
+
+6- Son autoridades competentes en materia de seguridsad de las redes y los sistemas de información las siguientes 
+
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/60c0b29f-a836-4fb7-b2e9-6bc7dad5ebf2)
+
+7 Que organismo es el encargaso de la asistencia al presidente 
+
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/38208429-f331-413a-823f-bd82d89c93ca)
+
+
+8 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/63e9881d-dc42-48f8-8e34-fbe63c754b70)
+
+9 
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/5f3d3c63-894b-4a80-8687-169c8fe8349b)
+
+
+10 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/d663de2a-db8e-4fb3-a339-0ab5f3f5cff8)
+
+11
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/12ff4c44-a10d-4c46-afc8-0e56f2f056e2)
+
+
+12 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/d256d3b0-a7e3-494c-afdd-df3305dca230)
+
+13 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/b32af699-497d-401c-8bb2-633df066cce4)
+
+
+14 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/4199b566-104d-4487-8b9e-28768b2f2b97)
+
+
+15 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/6a576f53-e290-47e5-88e3-a0503ec91136)
+
+
+16 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/cf39427e-20e2-4278-8cfe-56fcdd74d32f)
+
+
+17 
+
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/144c0d05-56d6-41e0-a1ed-c293714334bb)
+
+
+18 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/5798a631-1de4-4cc4-a27b-9cafe82b2f99)
+
+19 
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/86a775a2-7856-4a75-b1d8-e09dc31c3897)
+
+20 
+
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/d61085c0-90fb-4bdd-9b4e-cf8927815221)
+
+
+
+
+
 
 
