@@ -25,6 +25,16 @@
    * 2.8 Indicador de impacto y Riesgo --> mide lo que puede pasar
    * 2.9 Salvaguardas
    * 2.10 Alcance y profundidad
+* 3 Tratamiento del Riesgo 
+   * 
+   * 
+   * 
+   * 
+   * 
+   * 
+   * 
+   * 
+   * 
 
 ##  1 Gestión de Riesgos _ Conceptos generales 
    * 1.1 Riesgos
