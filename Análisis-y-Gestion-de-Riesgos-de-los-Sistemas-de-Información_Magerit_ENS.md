@@ -25,17 +25,28 @@
    * 2.8 Indicador de impacto y Riesgo --> mide lo que puede pasar
    * 2.9 Salvaguardas
    * 2.10 Alcance y profundidad
-* 3 Tratamiento del Riesgo 
-   * 
-   * 
-   * 
-   * 
-   * 
-   * 
-   * 
-   * 
-   * 
 
+* 3 Tratamiento del Riesgo 
+
+   * Introducción --> El tratamiento del riesgos_ Proceso de Gestión de Riesgo = Proyesto de analisis - Plan de seguridad - Metodo de Analisis de Magerit
+   * Introducción --> El tratamiento del riesgos --> Toma de decisiones ...
+   * Introducción --> El tratamiento del riesgos_ Se puede decir .... Esquema  
+   * Introducción --> Analizar la situación
+   * Evaluar --> Evaluación consiste en ---
+   * Decidir --> Decisión sobre un diagrama de riesgo de 4 niveles (mapa de calor)
+   * Decidir --> Criterios de decisión
+   * Decidir --> 4 Formas de tratar el riesgo 
+   * Decidir --> Salvaguardas y estudio de riesgos
+   * Decidir --> Según su situación --> Plan de tratamiento
+   * Decidir --> Coste de aplicar las salvaguardas
+   * Decidir --> Equilibrio valor - coste
+   * Decidir --> Cuentas --> 4 posibilidades de actuacion sobre un sistema hipotetico
+   * Decidir --> Cuentas -->
+   * Decidir --> Cuentas --> Toma de decisiones
+   * Decidir --> Aceptación del Riesgo 
+   * Decidir --> Plan de seguridad (Establecer un marco , Un calendario de ejecución y marco operacional)
+   * Actuar --> Soporte en herramientas_PILAR 
+   * Resumen --> Un riesgo pueder ser ...
 ##  1 Gestión de Riesgos _ Conceptos generales 
    * 1.1 Riesgos
 
@@ -190,25 +201,6 @@
 
 ## 3 Tratamiento del Riesgo 
 
-   * Introducción --> El tratamiento del riesgos_ Proceso de Gestión de Riesgo = Proyesto de analisis - Plan de seguridad - Metodo de Analisis de Magerit
-   * Introducción --> El tratamiento del riesgos --> Toma de decisiones ...
-   * Introducción --> El tratamiento del riesgos_ Se puede decir .... Esquema  
-   * Introducción --> Analizar la situación
-   * Evaluar --> Evaluación consiste en ---
-   * Decidir --> Decisión sobre un diagrama de riesgo de 4 niveles (mapa de calor)
-   * Decidir --> Criterios de decisión
-   * Decidir --> 4 Formas de tratar el riesgo 
-   * Decidir --> Salvaguardas y estudio de riesgos
-   * Decidir --> Según su situación --> Plan de tratamiento
-   * Decidir --> Coste de aplicar las salvaguardas
-   * Decidir --> Equilibrio valor - coste
-   * Decidir --> Cuentas --> 4 posibilidades de actuacion sobre un sistema hipotetico
-   * Decidir --> Cuentas -->
-   * Decidir --> Cuentas --> Toma de decisiones
-   * Decidir --> Aceptación del Riesgo 
-   * Decidir --> Plan de seguridad (Establecer un marco , Un calendario de ejecución y marco operacional)
-   * Actuar --> Soporte en herramientas_PILAR 
-   * Resumen --> Un riesgo pueder ser ...
 
 
 
