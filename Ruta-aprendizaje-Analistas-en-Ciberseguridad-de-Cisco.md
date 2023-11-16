@@ -162,10 +162,16 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
       * Identifica tipos de datos de supervisión de la red
 
    * 10.2 Registros de terminales
-      * 
-      * 
-      * 
+      * Registros de host
+      * Syslog
+      * Registros del servidor
+      * SIEM y recopilación de registros
+      * Identifique los niveles de seguridad de los eventos de Windows
+ 
    * 10.3 Registros de Redes
+      * 
+      * 
+      * 
    * 10.4 Resumen 
 * 11 Evaluar Alertas
 * 12 Cuestionario para asimilar conceptos
