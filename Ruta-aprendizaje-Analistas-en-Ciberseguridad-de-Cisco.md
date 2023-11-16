@@ -194,9 +194,13 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
       * laboratorio: Reglas de Snort y Firewall
 
    * 11.2 Descripción general de la evaluación de alertas
-      * 
-      * 
-      * 
+      * La necesidad de evaluar las alertas
+      * Evaluación de alertas
+      * Análisis determinístico y análisis probabilístico
+      * identifique escenarios determinísticos y probabilísticos
+      * identifique la clasificación de alertas
+      * laboratorio: Clasificar alertas
+
    * 11.3
 
 * 12 Cuestionario para asimilar conceptos
