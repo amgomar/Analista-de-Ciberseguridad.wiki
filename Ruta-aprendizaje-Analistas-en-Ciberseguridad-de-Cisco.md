@@ -51,45 +51,50 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 ### Módulo 1: Comprendiendo que es Defensa
 
 ```
+Contenidos Módulo 1: Comprendiendo que es Defensa
+
 * 1.1 Defensa en profundidad
 * 1.2 Gestión de Operaciones de Ciberseguridad
 * 1.3 Políticas, Regulaciones, y Estándares de Seguridad
 * 1.4 Resumen de comprensión de la defensa
+
+
+ * 1.1 Defensa en profundidad
+
+    * Activos, vulnerabilidades y amenazas
+    * Identificar los activos
+    * Clasificación de los activos
+    * Estandarización de activos
+    * Etapas del ciclo de vida de los activos
+    * Identificación de vulnerabilidades
+    * Identificar amenazas
+    * Security Onion y Security Artichoke
+    * Estrategias de defensa en profundidad
+
+ * 1.2 Gestión de Operaciones de Ciberseguridad
+
+    * Administración de la configuración
+    * Archivos de registro
+    * Registros del sistema operativo y registros de seguridad de aplicaciones
+    * Analizadores de protocolo
+    * Verificación de conocimiento
+
+ * 1.3 Políticas, Regulaciones, y Estándares de Seguridad
+    * Políticas de la empresa
+    * Política de seguridad
+    * Políticas BYOD (Bring Your Own Device)
+    * Cumplimiento de reglamentos y normas
+    * Práctica de laboratorio - Documentar los problemas de ciberseguridad de la empresa
+
+ * 1.4 Resumen de comprensión de la defensa
 ```
-
-> * 1.1 Defensa en profundidad
->    * Activos, vulnerabilidades y amenazas
->    * Identificar los activos
->    * Clasificación de los activos
->    * Estandarización de activos
->    * Etapas del ciclo de vida de los activos
->    * Identificación de vulnerabilidades
->    * Identificar amenazas
->    * Security Onion y Security Artichoke
->    * Estrategias de defensa en profundidad
-
-> * 1.2 Gestión de Operaciones de Ciberseguridad
->    * Administración de la configuración
->    * Archivos de registro
->    * Registros del sistema operativo y registros de seguridad de aplicaciones
->    * Analizadores de protocolo
->    * Verificación de conocimiento
-
-> * 1.3 Políticas, Regulaciones, y Estándares de Seguridad
->    * Políticas de la empresa
->    * Política de seguridad
->    * Políticas BYOD (Bring Your Own Device)
->    * Cumplimiento de reglamentos y normas
->    * Práctica de laboratorio - Documentar los problemas de ciberseguridad de la empresa
-
-> * 1.4 Resumen de comprensión de la defensa
-
 ***
 
 ### Módulo 2: Defensa del sistema y de la Red
  
  ```
-Módulo 2: Defensa del sistema y de la Red
+Contenidos Módulo 2: Defensa del sistema y de la Red
+
    * 2.1 Seguridad física
    * 2.2 Seguridad de las aplicaciones
    * 2.3 Endurecimiento de la red: Servicios y protocolos
@@ -99,75 +104,134 @@ Módulo 2: Defensa del sistema y de la Red
    * 2.7 Sistemas embebidos y especializados
    * 2.8 Video de Packet Tracer - Implementar la seguridad física con dispositivos de IoT
    * 2.9 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
+
+
+ * 2.1 Seguridad física
+
+    * Cercas y barreras físicas
+    * Biometría
+    * Tarjetas de identificación y registros de acceso
+    * Vigilancia
+
+ * 2.2 Seguridad de las aplicaciones
+
+    * Desarrollo de aplicaciones
+    * Técnicas de codificación de seguridad
+    * Validación de entrada
+    * Reglas de validación
+    * Controles de integridad
+    * Otras prácticas de seguridad de las aplicaciones
+    * identificar qué prácticas de seguridad describe el especialista en ciberseguridad a continuación
+    * Gestión de amenazas a las aplicaciones
+    * Práctica de laboratorio - Investigación de OWASP
+
+ * 2.3 Endurecimiento de la red: Servicios y protocolos
+
+    * Servicios de red y enrutamiento
+    * Telnet, SSH y SCP
+    * Protocolos seguros
+    * identificar qué protocolo se está utilizando para gobernar la comunicación entre los dispositivos de la red
+
+ * 2.4 Endurecimiento de la red: Segmentación
+
+    * Redes de área local virtuales (VLAN)
+    * La zona desmilitarizada (DMZ)
+    * Gestión de amenazas a la LAN 
+    * ¿Puede identificar las contramedidas que hay que poner en marcha para gestionar las siguientes amenazas a la ciberseguridad?
+
+ * 2.5 Protección de dispositivos móviles e inalámbricos
+
+    * Seguridad de dispositivos inalámbricos
+    * Video de Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
+    * Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
+    * Autenticación
+    * Protocolos de Autenticación
+    * Autenticación mutua
+    * Métodos de comunicación
+    * Administración de Dispositivos Móviles
+    * Protecciones de dispositivos móviles
+    * Seguimiento por GPS
+    * Traiga su propio dispositivo
+
+ * 2.6 Resiliencia de la ciberseguridad
+
+    * Alta disponibilidad
+    * Los cinco nueves
+    * Puntos únicos de falla
+    * Redundancia N+1
+    * RAID_ Niveles de RAID
+    * Spanning Tree
+    * Redundancia del router
+    * Redundancia de la ubicación
+    * Diseño resiliente
+    * Copias de seguridad del sistema y de los datos
+    * Diseño de sistemas de alta disponibilidad
+    * Energía
+    * Calefacción, ventilación y aire acondicionado (HAVC)
+    * Manejo de las amenazas a las instalaciones físicas
+    * Administrador de amenazas -->  relacionar las amenazas del dominio de las instalaciones físicas que han identificado
+
+ * 2.7 Sistemas embebidos y especializados
+
+    * Amenazas para sectores clave de la industria
+    * El surgimiento de Internet de las Cosas
+    * Sistemas embebidos
+    *  Internet de las Cosas (IoT)
+    * Equipos de VoIP
+    * Sistemas embebidos de propósito especial
+    * Tecnologías de engaño
+    * Video de Packet Tracer - Implementar la seguridad física con dispositivos de IoT
+    * Packet Tracer - Implementar la seguridad física con dispositivos de IoT
+```   
+***
+
+### Módulo 3: Control de Acceso
+
+```
+Contenidos Módulo 3: Control de Acceso
+* 3.1 Controles de acceso
+* 3.2 Conceptos del control de acceso
+* 3.3 Administración de cuentas
+* 3.4 Uso y funcionamiento de AAA
+* 3.5 Resumen de Control de Acceso
+
+3.1 Controles de acceso
+   * CA físico
+   * CA lógico
+   * CA administrativo
+   * CA Administrativos en detalle
+   * ¿Qué es la identificación?
+   * Gestión de identidad federada
+   * Métodos de autenticación
+   * Autenticación multifactor
+   * Vídeo de Packet Tracer - Configurar el control de acceso
+   * Práctica de laboratorio - Configurar la autenticación y la autorización en Linux
+  
+3.2 Conceptos del control de acceso
+
+   * Seguridad de confianza cero
+   * Modelos de control de acceso
+   * Sistemas de control de acceso a la red (NAC: Network Access Control)
+   * Identifique el modelo de control de acceso
+   
+3.3 Administración de cuentas
+   * 
+   * 
+   * 
+   * 
+   * 
+
+
+3.4 Uso y funcionamiento de AAA
+3.5 Resumen de Control de Acceso
+
 ```
 
-* 2.1 Seguridad física
-   * Cercas y barreras físicas
-   * Biometría
-   * Tarjetas de identificación y registros de acceso
-   * Vigilancia
-* 2.2 Seguridad de las aplicaciones
-   * Desarrollo de aplicaciones
-   * Técnicas de codificación de seguridad
-   * Validación de entrada
-   * Reglas de validación
-   * Controles de integridad
-   * Otras prácticas de seguridad de las aplicaciones
-   * identificar qué prácticas de seguridad describe el especialista en ciberseguridad a continuación
-   * Gestión de amenazas a las aplicaciones
-   * Práctica de laboratorio - Investigación de OWASP
-* 2.3 Endurecimiento de la red: Servicios y protocolos
-   * Servicios de red y enrutamiento
-   * Telnet, SSH y SCP
-   * Protocolos seguros
-   * identificar qué protocolo se está utilizando para gobernar la comunicación entre los dispositivos de la red
-* 2.4 Endurecimiento de la red: Segmentación
-   * Redes de área local virtuales (VLAN)
-   * La zona desmilitarizada (DMZ)
-   * Gestión de amenazas a la LAN 
-   * ¿Puede identificar las contramedidas que hay que poner en marcha para gestionar las siguientes amenazas a la ciberseguridad?
-* 2.5 Protección de dispositivos móviles e inalámbricos
-   * Seguridad de dispositivos inalámbricos
-   * Video de Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
-   * Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
-   * Autenticación
-   * Protocolos de Autenticación
-   * Autenticación mutua
-   * Métodos de comunicación
-   * Administración de Dispositivos Móviles
-   * Protecciones de dispositivos móviles
-   * Seguimiento por GPS
-   * Traiga su propio dispositivo
-* 2.6 Resiliencia de la ciberseguridad
-   * Alta disponibilidad
-   * Los cinco nueves
-   * Puntos únicos de falla
-   * Redundancia N+1
-   * RAID_ Niveles de RAID
-   * Spanning Tree
-   * Redundancia del router
-   * Redundancia de la ubicación
-   * Diseño resiliente
-   * Copias de seguridad del sistema y de los datos
-   * Diseño de sistemas de alta disponibilidad
-   * Energía
-   * Calefacción, ventilación y aire acondicionado (HAVC)
-   * Manejo de las amenazas a las instalaciones físicas
-   * Administrador de amenazas -->  relacionar las amenazas del dominio de las instalaciones físicas que han identificado
-* 2.7 Sistemas embebidos y especializados
-   * Amenazas para sectores clave de la industria
-   * El surgimiento de Internet de las Cosas
-   * Sistemas embebidos
-   *  Internet de las Cosas (IoT)
-   * Equipos de VoIP
-   * Sistemas embebidos de propósito especial
-   * Tecnologías de engaño
-   * Video de Packet Tracer - Implementar la seguridad física con dispositivos de IoT
-   * Packet Tracer - Implementar la seguridad física con dispositivos de IoT
-   
 
-* 2.8 Video de Packet Tracer - Implementar la seguridad física con dispositivos de IoT
-* 2.9 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
+### Módulo 4: Listas de control de acceso
+### Módulo 5: Tecnologías de Firewall
+### Módulo 6: Firewalls de política  basados en zonas
+### Módulo 7: Seguridad en la nube
 
 ### Módulo 8: Criptografía 
    * 8.1 Confidencialidad 
@@ -426,7 +490,7 @@ Módulo 2: Defensa del sistema y de la Red
 5 Defensa de red 2.2.11 Práctica de laboratorio - Investigación de OWASP
 5 Defensa de red 2.5.4  Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
 5 Defensa de red 2.7.13 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
-
+5 Defensa de red 3.1.17 Práctica de laboratorio - Configurar la autenticación y la autorización en Linux
 
 * Laboratorio - Recopilación de Información del Sistema Después de un Incidente
 * Laboratorio - Análisis del Ataque
