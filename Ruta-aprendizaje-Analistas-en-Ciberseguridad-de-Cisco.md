@@ -169,17 +169,36 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
       * Identifique los niveles de seguridad de los eventos de Windows
  
    * 10.3 Registros de Redes
-      * 
-      * 
-      * 
-      * 
-      * 
-      * 
-      * 
-      * 
-      * 
+      * Tcpdump --> Herramienta de comandos, analizador de paquetes muy popular
+      * NetFlow--> es un protocolo desarrollado por Cisco como herramienta para la solución de problemas de red y la auditoría con base en la red
+      * Visibilidad y control de las aplicaciones --> Cisco Application Visibility and Control (AVC), reconocer, analizar y controlar más de 1000 aplicaciones
+      * Registros del filtro de contenidos --> Cisco Email Security Appliance (ESA) y Cisco Web Security Appliance (WSA), ofrecen una amplia gama de funcionalidades para el monitoreo de la seguridad.
+      * Registro desde dispositivos Cisco --> envíen eventos y alertas a las plataformas de administración de la seguridad utilizando SNMP o syslog
+      * Registros del proxy --> utilizados para las solicitudes web y de DNS, contienen registros valiosos, fuente principal de datos para el monitoreo de seguridad de la red.
+      * Firewalls de próxima generación -->  Firewall Next-Generation o NextGen 
+      * identifique la tecnología de seguridad a partir de la descripción de datos
+      * Identifique los tipos de eventos del firewall NextGen
+      * Packet Tracer - Explorar una implementación de NetFlow
+      * Packet Tracer - Registro desde varias fuentes
+
    * 10.4 Resumen 
-* 11 Evaluar Alertas
+
+* Módulo 11: Evaluar Alertas
+   * 11.1 Fuentes de las alertas
+      * Cebolla de seguridad
+      * Herramientas de detección para recopilar datos de alertas
+      * Herramientas de análisis
+      * Generación de alertas
+      * Reglas y alertas
+      * Estructura de la regla de Snort
+      * laboratorio: Reglas de Snort y Firewall
+
+   * 11.2 Descripción general de la evaluación de alertas
+      * 
+      * 
+      * 
+   * 11.3
+
 * 12 Cuestionario para asimilar conceptos
 
 # Tema 6: Administración de Amenazas Cibernéticas
@@ -276,6 +295,8 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 * Laboratorio - Análisis del Ataque
 * Laboratorio - Manejo de Incidentes
 * Laboratorio - Recomendar Medidas de Recuperación tras un Desastre
+* Packet Tracer - Defensa de red - M10 Registro de redes-->  Explorar una implementación de NetFlow
+* Packet Tracer - Defensa de red - M10 Registro de redes-->  Registro desde varias fuentes
 
 
 
