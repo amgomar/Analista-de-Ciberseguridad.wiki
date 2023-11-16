@@ -50,8 +50,6 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
  
 ### Módulo 1: Comprendiendo que es Defensa
 
-Índice contenidos: 
-
 * 1.1 Defensa en profundidad
 * 1.2 Gestión de Operaciones de Ciberseguridad
 * 1.3 Políticas, Regulaciones, y Estándares de Seguridad
@@ -61,12 +59,21 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 
 * 1.1 Defensa en profundidad
    * Activos, vulnerabilidades y amenazas
+   * Identificar los activos
+   * Clasificación de los activos
+   * Estandarización de activos
+   * Etapas del ciclo de vida de los activos
+   * Identificación de vulnerabilidades
+   * Identificar amenazas
+   * Security Onion y Security Artichoke
+   * Estrategias de defensa en profundidad
+* 1.2 Gestión de Operaciones de Ciberseguridad
    * 
    * 
    * 
    * 
-   * 
-   * 
+* 1.3 Políticas, Regulaciones, y Estándares de Seguridad
+* 1.4 Resumen de comprensión de la defensa
 
 ### Módulo 8: Criptografía 
    * 8.1 Confidencialidad 
