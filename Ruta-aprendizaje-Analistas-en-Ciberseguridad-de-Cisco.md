@@ -155,9 +155,17 @@ Módulo 2: Defensa del sistema y de la Red
    * Manejo de las amenazas a las instalaciones físicas
    * Administrador de amenazas -->  relacionar las amenazas del dominio de las instalaciones físicas que han identificado
 * 2.7 Sistemas embebidos y especializados
+   * Amenazas para sectores clave de la industria
+   * El surgimiento de Internet de las Cosas
+   * Sistemas embebidos
+   *  Internet de las Cosas (IoT)
+   * Equipos de VoIP
+   * Sistemas embebidos de propósito especial
    * 
    * 
    * 
+   * 
+
 * 2.8 Video de Packet Tracer - Implementar la seguridad física con dispositivos de IoT
 * 2.9 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
 
