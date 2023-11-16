@@ -49,7 +49,7 @@ Módulo 1: Comprendiendo que es Defensa
 
 1.4 Resumen de comprensión de la defensa
 
-***
+******************************************************************************************
 
 Módulo 2: Defensa del sistema y de la Red
  
@@ -130,7 +130,7 @@ Módulo 2: Defensa del sistema y de la Red
     * Video de Packet Tracer - Implementar la seguridad física con dispositivos de IoT
     * Packet Tracer - Implementar la seguridad física con dispositivos de IoT
   
-***
+*********************************************************************************************
 
 # Módulo 3: Control de Acceso
 
@@ -176,7 +176,7 @@ Módulo 2: Defensa del sistema y de la Red
 3.5 Resumen de Control de Acceso
 
 
-
+******************************************************************************************
 
 Módulo 4: Listas de control de acceso
 
@@ -192,7 +192,7 @@ Módulo 4: Listas de control de acceso
 * 4.8 Resumen de Listas de Control de Acceso
 
 ```
-
+******************************************************************************************
 
 # Módulo 5: Tecnologías de Firewall
 
@@ -203,7 +203,7 @@ Contenido del Módulo 5: Tecnologías de Firewall
 * 5.2 Firewalls en el diseño de redes
 * 5.3 Resumen de tecnologías de firewall
 
-```
+******************************************************************************************
 
 # Módulo 6: Firewalls de política  basados en zonas
 
@@ -215,7 +215,7 @@ Contenido Módulo 6: Firewalls de política  basados en zonas
 * 6.3 Configurar un ZPF
 * 6.4 Resumen de los firewalls basados en zonas
 
-```
+******************************************************************************************
 
 # Módulo 7: Seguridad en la nube
 
@@ -231,22 +231,11 @@ Contenido Módulo 7: Seguridad en la nube
 * 7.7 Resumen de seguridad en la nube
 
 
-```
-# Módulo 8: Criptografía 
+******************************************************************************************
 
-```
-Contenidos Módulo 8: Criptografía
+Módulo 8: Criptografía 
 
-8.1 Confidencialidad  
-8.2 Ocultamiento de Datos
-8.3 Integridad y Autenticidad
-8.4 Uso de Hashes
-8.5 Criptografía de Clave Pública
-8.6 Las autoridades y el sistema de confianza de PKI
-8.7 Aplicaciones e impactos de la Criptografía
-8.8 Resumen
-
- * 8.1 Confidencialidad 
+8.1 Confidencialidad 
       * Confidencialidad de los datos
       * Cifrado simétrico
       * Cifrado Asimétrico
@@ -259,19 +248,19 @@ Contenidos Módulo 8: Criptografía
       * Laboratorio - Examinar Telnet y SSH en Wiresark
       * Laboratorio - Determinar el algoritmo de cifrado que se utiizará
 
-   * 8.2 Ocultamiento de Datos
+8.2 Ocultamiento de Datos
       * Técnicas de enmascaramiento de datos
       * Esteganografía
       * Video Laboratorio : Uso de esteganografía para ocultar datos
       * Laboratorio: Uso de esteganografia para ocultar datos
 
-   * 8.3 Integridad y Autenticidad
+8.3 Integridad y Autenticidad
       * Protección de las comunicaciones
       * Funciones hash criptográficas
       * MD5 y SHA
       * Autenticación de origen
 
-   * 8.4 Uso de Hashes
+8.4 Uso de Hashes
       * Hashing de archivos y medios digitales
       * Hashing de contraseñas
       * Descifrado de hashes
@@ -281,14 +270,14 @@ Contenidos Módulo 8: Criptografía
       * Prevención de Ataqes
       * Laboratorio - Convertir elementos en hashes (hashing)
 
-   * 8.5 Criptografía de Clave Pública
+8.5 Criptografía de Clave Pública
       * Uso de la Firma digital
       * Firmas digitales para la firma de código
       * Firmas digitales para certificados digitales
       * Video - Generación y uso de una firma digital
       * Laboratorio - Generación y uso de una firma digital
 
-   * 8.6 Las autoridades y el sistema de confianza de PKI
+8.6 Las autoridades y el sistema de confianza de PKI
       * Gestión de la clave pública
       * La infraestructura de clave pública
       * El sistema de autoridades PKI
@@ -298,27 +287,19 @@ Contenidos Módulo 8: Criptografía
       * Evaluación de PKI
       * laboratorio: Almacenes de la autoridad de certificación
 
-   * 8.7 Aplicaciones e impactos de la Criptografía
+8.7 Aplicaciones e impactos de la Criptografía
       * Aplicaciones PKI
       * Transacciones de red encriptadas
       * Cifrado y supervisión de la seguridad
       * Recomendar cifrado
 
-   * 8.8 Resumen
-```
+8.8 Resumen
 
+******************************************************************************************
 
-#  Módulo 9: Tecnologías y protocolos
+Módulo 9: Tecnologías y protocolos
 
-```
-Contenido del Módulo 9: Tecnologías y protocolos
-
-* 9.1 Monitoreo de protocolos comunes
-* 9.2 Tecnologías de seguridad
-* 9.3 Resumen test
-
-
-   * 9.1 Monitoreo de protocolos comunes
+9.1 Monitoreo de protocolos comunes
       * SysLog y NTP
          * SysLog --> se usa para registrar mensajes de eventos provenientes de terminales y dispositivos de red UDP 514
       * NTP --> protocolo de tiempo de red usados por todos los dispositivos para los mensajes de syslog tengan la misma marca de tiempo
@@ -334,7 +315,7 @@ Contenido del Módulo 9: Tecnologías y protocolos
       * DNS puede utilizarse para exfiltrar datos ocultos en los mensajes de consulta.
       * Los sellos NTP pueden estar corruptos y complicar la correlación de eventos.
 
-   * 9.2 Tecnologías de seguridad
+9.2 Tecnologías de seguridad
       * ACL Access Control List --> uso de ACL para autorizar solamente determinados tipos de tráfico de (ICMP) 
       * NAT y PAT --> La traducción de direcciones de red (NAT) y la traducción de direcciones de puerto (PAT) 
       * Encriptación, encapsulación y tunelización 
@@ -347,7 +328,7 @@ Contenido del Módulo 9: Tecnologías y protocolos
          * ACL puede ser derrotada por paquetes que contengan direcciones IP falsas.
          * Encriptación Hace que el contenido de los mensajes y los archivos adjuntos sea ilegible
          * TOR oculta los datos de identidad de los usuarios que navegan por la web.
-   * 9.3 Resumen test
+9.3 Resumen test
       
       * ¿Cómo utilizan los ciberdelincuentes un iFrame malicioso? El iFrame permite que el navegador cargue una página web de otra fuente.
       * ¿De qué manera el uso de HTTPS aumenta los desafíos relacionados con el monitoreo de seguridad dentro de redes empresariales? El tráfico HTTPS permite la encriptación punto a punto
@@ -363,36 +344,28 @@ Contenido del Módulo 9: Tecnologías y protocolos
       * Cuáles tres tipos de tráfico ICMP deben permitirse acceder a una red interna desde Internet? Respuesta - Destino inalcanzablre y ¿?
       * Los mensajes de sondeo LBM pueden aparecer como tráfico sospechoso.  
 
-```
+******************************************************************************************
 
-***
+Módulo 10: Datos de seguridad de red
 
-# Módulo 10: Datos de seguridad de red
+10.1 Tipos de datos de seguridad
 
-```
-Contenido del Módulo 10: Datos de seguridad de red
-
-* 10.1 Tipos de datos de seguridad
-* 10.2 Registros de terminales
-* 10.3 Registros de Redes
-* 10.4 Resumen 
-
-
-   * 10.1 Tipos de datos de seguridad
       * Datos de alerta --> son mensajes generados por sistemas de  (IPS) o (IDS)
       * Datos de sesión y de la transacción --> 
       * Capturas de paquetes completos
       * Datos estadísticos
       * Identifica tipos de datos de supervisión de la red
 
-   * 10.2 Registros de terminales
+10.2 Registros de terminales
+
       * Registros de host
       * Syslog
       * Registros del servidor
       * SIEM y recopilación de registros
       * Identifique los niveles de seguridad de los eventos de Windows
  
-   * 10.3 Registros de Redes
+10.3 Registros de Redes
+
       * Tcpdump --> Herramienta de comandos, analizador de paquetes muy popular
       * NetFlow--> es un protocolo desarrollado por Cisco como herramienta para la solución de problemas de red y la auditoría con base en la red
       * Visibilidad y control de las aplicaciones --> Cisco Application Visibility and Control (AVC), reconocer, analizar y controlar más de 1000 aplicaciones
@@ -405,23 +378,13 @@ Contenido del Módulo 10: Datos de seguridad de red
       * Packet Tracer - Explorar una implementación de NetFlow
       * Packet Tracer - Registro desde varias fuentes
 
-   * 10.4 Resumen 
+10.4 Resumen 
 
-```
+******************************************************************************************
 
-***
-
-#  Módulo 11: Evaluar Alertas
-
-```
-Contenido del Módulo 11: Evaluar Alertas
+Módulo 11: Evaluar Alertas
 
 11.1 Fuentes de las alertas
-11.2 Descripción general de la evaluación de alertas
-11.3 Resumen
-
-
-   * 11.1 Fuentes de las alertas
       * Cebolla de seguridad
       * Herramientas de detección para recopilar datos de alertas
       * Herramientas de análisis
@@ -430,7 +393,7 @@ Contenido del Módulo 11: Evaluar Alertas
       * Estructura de la regla de Snort
       * laboratorio: Reglas de Snort y Firewall
 
-   * 11.2 Descripción general de la evaluación de alertas
+11.2 Descripción general de la evaluación de alertas
       * La necesidad de evaluar las alertas
       * Evaluación de alertas
       * Análisis determinístico y análisis probabilístico
@@ -438,13 +401,9 @@ Contenido del Módulo 11: Evaluar Alertas
       * identifique la clasificación de alertas
       * laboratorio: Clasificar alertas
 
-   * 11.3 Resumen
+11.3 Resumen
+
 ```
-
-
-
-
-
 
 
 
