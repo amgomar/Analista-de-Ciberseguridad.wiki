@@ -181,54 +181,49 @@ Módulo 2: Defensa del sistema y de la Red
 Módulo 4: Listas de control de acceso
 
 
+4.1  Introducción a las Listas de Control de Acceso
+4.2 Enmascaramiento wildcard
+4.3 Configurar ACL
+4.4 Sintaxis de ACL con nombre estándar IPv4
+4.5 Implementar ACL
+4.6 Mitigar ataques con ACL
+4.7 ACL de IPv6
+4.8 Resumen de Listas de Control de Acceso
 
-* 4.1  Introducción a las Listas de Control de Acceso
-* 4.2 Enmascaramiento wildcard
-* 4.3 Configurar ACL
-* 4.4 Sintaxis de ACL con nombre estándar IPv4
-* 4.5 Implementar ACL
-* 4.6 Mitigar ataques con ACL
-* 4.7 ACL de IPv6
-* 4.8 Resumen de Listas de Control de Acceso
-
-```
-******************************************************************************************
-
-# Módulo 5: Tecnologías de Firewall
-
-```
-Contenido del Módulo 5: Tecnologías de Firewall
-
-* 5.1 Redes seguras con firewalls
-* 5.2 Firewalls en el diseño de redes
-* 5.3 Resumen de tecnologías de firewall
 
 ******************************************************************************************
 
-# Módulo 6: Firewalls de política  basados en zonas
+Módulo 5: Tecnologías de Firewall
 
-```
-Contenido Módulo 6: Firewalls de política  basados en zonas
 
-* 6.1 Beneficios de un ZPF
-* 6.2 Funcionamiento del ZPF
-* 6.3 Configurar un ZPF
-* 6.4 Resumen de los firewalls basados en zonas
+5.1 Redes seguras con firewalls
+5.2 Firewalls en el diseño de redes
+5.3 Resumen de tecnologías de firewall
 
 ******************************************************************************************
 
-# Módulo 7: Seguridad en la nube
+Módulo 6: Firewalls de política  basados en zonas
 
-```
-Contenido Módulo 7: Seguridad en la nube
 
-* 7.1 Virtualización y computación en la nube
-* 7.2 Los dominios de la seguridad en la nube
-* 7.3 Seguridad de la infraestructura en la nube
-* 7.4 Seguridad de aplicaciones en la nube
-* 7.5 Seguridad de datos en la nube
-* 7.6 Protección de máquinas virtuales
-* 7.7 Resumen de seguridad en la nube
+
+6.1 Beneficios de un ZPF
+6.2 Funcionamiento del ZPF
+6.3 Configurar un ZPF
+6.4 Resumen de los firewalls basados en zonas
+
+******************************************************************************************
+
+Módulo 7: Seguridad en la nube
+
+
+
+7.1 Virtualización y computación en la nube
+7.2 Los dominios de la seguridad en la nube
+7.3 Seguridad de la infraestructura en la nube
+7.4 Seguridad de aplicaciones en la nube
+7.5 Seguridad de datos en la nube
+7.6 Protección de máquinas virtuales
+7.7 Resumen de seguridad en la nube
 
 
 ******************************************************************************************
