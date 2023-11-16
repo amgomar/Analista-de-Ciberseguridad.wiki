@@ -5,27 +5,18 @@ Esta wiki de Analista en Ciberseguridad contiene todos los contenidos necesarios
 # Índice de contenidos
 ***
 
+1. Introducción a la Ciberseguridad
 
-Introducción a la Ciberseguridad
+2. Conceptos básicos de redes
 
+3. Dispositivos de Red y Configuración Inicial
 
+4. Seguridad en Terminales
 
-Conceptos básicos de redes
+5. Defensa de la Red
 
-
-
- Dispositivos de Red y Configuración Inicial
-
-
-
- Seguridad en Terminales
-
- Defensa de la Red
+6. Administración de Amenazas Cibernéticas
 
 
-Administración de Amenazas Cibernéticas
-
-
-Exánenes de test para repasar todo lo aprendido
 
 
