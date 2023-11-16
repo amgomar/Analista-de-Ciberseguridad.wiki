@@ -33,9 +33,9 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 ***
 
 
-# 5 Defensa de la Red
-***
-## Curso 5. Defensa de la Red_ Índice Contenidos
+# Curso 5. Defensa de la Red
+
+## Índice Contenidos
 * Módulo 1: Comprendiendo que es Defensa
 * Módulo 2: Defensa del sistema y de la Red
 * Módulo 3: Control de Acceso
@@ -50,30 +50,116 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
  
 ### Módulo 1: Comprendiendo que es Defensa
 
+```
 * 1.1 Defensa en profundidad
 * 1.2 Gestión de Operaciones de Ciberseguridad
 * 1.3 Políticas, Regulaciones, y Estándares de Seguridad
 * 1.4 Resumen de comprensión de la defensa
+```
+
+> * 1.1 Defensa en profundidad
+>    * Activos, vulnerabilidades y amenazas
+>    * Identificar los activos
+>    * Clasificación de los activos
+>    * Estandarización de activos
+>    * Etapas del ciclo de vida de los activos
+>    * Identificación de vulnerabilidades
+>    * Identificar amenazas
+>    * Security Onion y Security Artichoke
+>    * Estrategias de defensa en profundidad
+
+> * 1.2 Gestión de Operaciones de Ciberseguridad
+>    * Administración de la configuración
+>    * Archivos de registro
+>    * Registros del sistema operativo y registros de seguridad de aplicaciones
+>    * Analizadores de protocolo
+>    * Verificación de conocimiento
+
+> * 1.3 Políticas, Regulaciones, y Estándares de Seguridad
+>    * Políticas de la empresa
+>    * Política de seguridad
+>    * Políticas BYOD (Bring Your Own Device)
+>    * Cumplimiento de reglamentos y normas
+>    * Práctica de laboratorio - Documentar los problemas de ciberseguridad de la empresa
+
+> * 1.4 Resumen de comprensión de la defensa
 
 ***
 
-* 1.1 Defensa en profundidad
-   * Activos, vulnerabilidades y amenazas
-   * Identificar los activos
-   * Clasificación de los activos
-   * Estandarización de activos
-   * Etapas del ciclo de vida de los activos
-   * Identificación de vulnerabilidades
-   * Identificar amenazas
-   * Security Onion y Security Artichoke
-   * Estrategias de defensa en profundidad
-* 1.2 Gestión de Operaciones de Ciberseguridad
+### Módulo 2: Defensa del sistema y de la Red
+ 
+ ```
+Módulo 2: Defensa del sistema y de la Red
+   * 2.1 Seguridad física
+   * 2.2 Seguridad de las aplicaciones
+   * 2.3 Endurecimiento de la red: Servicios y protocolos
+   * 2.4 Endurecimiento de la red: Segmentación
+   * 2.5 Protección de dispositivos móviles e inalámbricos
+   * 2.6 Resiliencia de la ciberseguridad
+   * 2.7 Sistemas embebidos y especializados
+   * 2.8 Video de Packet Tracer - Implementar la seguridad física con dispositivos de IoT
+   * 2.9 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
+```
+
+* 2.1 Seguridad física
+   * Cercas y barreras físicas
+   * Biometría
+   * Tarjetas de identificación y registros de acceso
+   * Vigilancia
+* 2.2 Seguridad de las aplicaciones
+   * Desarrollo de aplicaciones
+   * Técnicas de codificación de seguridad
+   * Validación de entrada
+   * Reglas de validación
+   * Controles de integridad
+   * Otras prácticas de seguridad de las aplicaciones
+   * identificar qué prácticas de seguridad describe el especialista en ciberseguridad a continuación
+   * Gestión de amenazas a las aplicaciones
+   * Práctica de laboratorio - Investigación de OWASP
+* 2.3 Endurecimiento de la red: Servicios y protocolos
+   * Servicios de red y enrutamiento
+   * Telnet, SSH y SCP
+   * Protocolos seguros
+   * identificar qué protocolo se está utilizando para gobernar la comunicación entre los dispositivos de la red
+* 2.4 Endurecimiento de la red: Segmentación
+   * Redes de área local virtuales (VLAN)
+   * La zona desmilitarizada (DMZ)
+   * Gestión de amenazas a la LAN 
+   * ¿Puede identificar las contramedidas que hay que poner en marcha para gestionar las siguientes amenazas a la ciberseguridad?
+* 2.5 Protección de dispositivos móviles e inalámbricos
+   * Seguridad de dispositivos inalámbricos
+   * Video de Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
+   * Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
+   * Autenticación
+   * Protocolos de Autenticación
+   * Autenticación mutua
+   * Métodos de comunicación
+   * Administración de Dispositivos Móviles
+   * Protecciones de dispositivos móviles
+   * Seguimiento por GPS
+   * Traiga su propio dispositivo
+* 2.6 Resiliencia de la ciberseguridad
+   * Alta disponibilidad
+   * Los cinco nueves
+   * Puntos únicos de falla
+   * Redundancia N+1
+   * RAID_ Niveles de RAID
+   * Spanning Tree
+   * Redundancia del router
+   * Redundancia de la ubicación
+   * Diseño resiliente
+   * Copias de seguridad del sistema y de los datos
+   * Diseño de sistemas de alta disponibilidad
+   * Energía
+   * Calefacción, ventilación y aire acondicionado (HAVC)
+   * Manejo de las amenazas a las instalaciones físicas
+   * Administrador de amenazas -->  relacionar las amenazas del dominio de las instalaciones físicas que han identificado
+* 2.7 Sistemas embebidos y especializados
    * 
    * 
    * 
-   * 
-* 1.3 Políticas, Regulaciones, y Estándares de Seguridad
-* 1.4 Resumen de comprensión de la defensa
+* 2.8 Video de Packet Tracer - Implementar la seguridad física con dispositivos de IoT
+* 2.9 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
 
 ### Módulo 8: Criptografía 
    * 8.1 Confidencialidad 
@@ -324,7 +410,15 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 ### 7 ENLACES DE INTERES 
 
 
-### 8 LABORATORIOS DE PRÁCTICA
+### 8 PRÁCTICA de Laboratorios
+
+
+5 Defensa de red 1.3.5 Práctica de laboratorio - Documentar los problemas de ciberseguridad de la empresa
+5 Defensa de red 2.7.13 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
+5 Defensa de red 2.2.11 Práctica de laboratorio - Investigación de OWASP
+5 Defensa de red 2.5.4 Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
+
+
 
 * Laboratorio - Recopilación de Información del Sistema Después de un Incidente
 * Laboratorio - Análisis del Ataque
