@@ -44,6 +44,67 @@ https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 * 6 Firewalls de política  basados en zonas
 * 7 Seguridad en la nube
 * 8 Criptografía
+  
+   * 8.1 Confidencialidad 
+      * Confidencialidad de los datos
+      * Cifrado simétrico
+      * Cifrado Asimétrico
+      * Cifrado Asimétrico - Confidencialidad     * 
+      * Cifrado Asimétrico - Autenticación
+      * Cifrado Asimétrico - Integridad
+      * Diffie-Helman
+      * Laboratorio - Uso de algoritmos de cifrado clásicos y modernos
+      * Laboratorio - Cifrar y descifrar datos con OpenSSL
+      * Laboratorio - Examinar Telnet y SSH en Wiresark
+      * Laboratorio - Determinar el algoritmo de cifrado que se utiizará
+
+   * 8.2 Ocultamiento de Datos
+      * Técnicas de enmascaramiento de datos
+      * Esteganografía
+      * Video Laboratorio : Uso de esteganografía para ocultar datos
+      * Laboratorio: Uso de esteganografia para ocultar datos
+
+   * 8.3 Integridad y Autenticidad
+      * Protección de las comunicaciones
+      * Funciones hash criptográficas
+      * MD5 y SHA
+      * Autenticación de origen
+
+   * 8.4 Uso de Hashes
+      * Hashing de archivos y medios digitales
+      * Hashing de contraseñas
+      * Descifrado de hashes
+      * Identificación de la terminilogía de hashing
+      * Salting
+      * Implementación de Salting
+      * Prevención de Ataqes
+      * Laboratorio - Convertir elementos en hashes (hashing)
+
+   * 8.5 Criptografía de Clave Pública
+      * Uso de la Firma digital
+      * Firmas digitales para la firma de código
+      * Firmas digitales para certificados digitales
+      * Video - Generación y uso de una firma digital
+      * Laboratorio - Generación y uso de una firma digital
+
+   * 8.6 Las autoridades y el sistema de confianza de PKI
+      * Gestión de la clave pública
+      * La infraestructura de clave pública
+      * El sistema de autoridades PKI
+      * El sistema de confianza PKI
+      * Interoperabilidad de los distintos proveedores de PKI
+      * Inscripción, autenticación y revocación de certificados
+      * Evaluación de PKI
+      * laboratorio: Almacenes de la autoridad de certificación
+
+   * 8.7 Aplicaciones e impactos de la Criptografía
+      * Aplicaciones PKI
+      * Transacciones de red encriptadas
+      * Cifrado y supervisión de la seguridad
+      * Recomendar cifrado
+
+   * 8.8 Resumen
+
 * 9 Tecnologías y protocolos
    * 9.1 Monitoreo de protocolos comunes
       * SysLog y NTP
