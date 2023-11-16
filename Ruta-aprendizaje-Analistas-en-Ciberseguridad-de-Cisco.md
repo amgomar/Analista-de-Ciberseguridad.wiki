@@ -215,14 +215,24 @@ Contenidos Módulo 3: Control de Acceso
    * Identifique el modelo de control de acceso
    
 3.3 Administración de cuentas
-   * 
-   * 
-   * 
-   * 
-   * 
-
+   * Tipos de cuenta
+   * Cuentas privilegiadas
+   * Control de acceso a los archivos
+   * Políticas de cuentas en Windows
+   * Gestión de la autenticación
+   * Código de autenticación de mensajes basado en hash (HMAC, Hash-Based Message Authentication Code)
+   * Protocolos y tecnologías de autenticación
+   * Aplicaciones de funciones hash criptográficas
+   * Estrategias de control de acceso
 
 3.4 Uso y funcionamiento de AAA
+
+   * Funcionamiento de AAA
+   * Autenticación AAA
+   * Registros de contabilidad AAA
+   *  Identifique las características de AAA
+   * Packet Tracer - Configurar la autenticación basada en servidor con TACACS+ y RADIUS
+   * 
 3.5 Resumen de Control de Acceso
 
 ```
@@ -491,6 +501,11 @@ Contenidos Módulo 3: Control de Acceso
 5 Defensa de red 2.5.4  Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
 5 Defensa de red 2.7.13 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
 5 Defensa de red 3.1.17 Práctica de laboratorio - Configurar la autenticación y la autorización en Linux
+5 Defensa de red 3.4.5 Packet Tracer - Configurar la autenticación basada en servidor con TACACS+ y RADIUS
+
+
+
+
 
 * Laboratorio - Recopilación de Información del Sistema Después de un Incidente
 * Laboratorio - Análisis del Ataque
