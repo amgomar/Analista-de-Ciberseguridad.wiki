@@ -161,10 +161,10 @@ Módulo 2: Defensa del sistema y de la Red
    *  Internet de las Cosas (IoT)
    * Equipos de VoIP
    * Sistemas embebidos de propósito especial
-   * 
-   * 
-   * 
-   * 
+   * Tecnologías de engaño
+   * Video de Packet Tracer - Implementar la seguridad física con dispositivos de IoT
+   * Packet Tracer - Implementar la seguridad física con dispositivos de IoT
+   
 
 * 2.8 Video de Packet Tracer - Implementar la seguridad física con dispositivos de IoT
 * 2.9 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
@@ -424,8 +424,8 @@ Módulo 2: Defensa del sistema y de la Red
 5 Defensa de red 1.3.5 Práctica de laboratorio - Documentar los problemas de ciberseguridad de la empresa
 5 Defensa de red 2.7.13 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
 5 Defensa de red 2.2.11 Práctica de laboratorio - Investigación de OWASP
-5 Defensa de red 2.5.4 Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
-
+5 Defensa de red 2.5.4  Packet Tracer - Configure el fortalecimiento y la seguridad del router inalámbrico.
+5 Defensa de red 2.7.13 Packet Tracer - Implementar la seguridad física con dispositivos de IoT
 
 
 * Laboratorio - Recopilación de Información del Sistema Después de un Incidente
