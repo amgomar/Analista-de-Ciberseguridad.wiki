@@ -256,7 +256,7 @@ Contenido Módulo 7: Seguridad en la nube
 
 
 ```
-### Módulo 8: Criptografía 
+# Módulo 8: Criptografía 
 
 ```
 Contenidos Módulo 8: Criptografía
