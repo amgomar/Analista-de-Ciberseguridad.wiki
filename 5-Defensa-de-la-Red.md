@@ -218,7 +218,7 @@ Contenido del Módulo 4: Listas de control de acceso
 ```
 
 
-### Módulo 5: Tecnologías de Firewall
+# Módulo 5: Tecnologías de Firewall
 
 ```
 Contenido del Módulo 5: Tecnologías de Firewall
@@ -241,7 +241,7 @@ Contenido Módulo 6: Firewalls de política  basados en zonas
 
 ```
 
-### Módulo 7: Seguridad en la nube
+# Módulo 7: Seguridad en la nube
 
 ```
 Contenido Módulo 7: Seguridad en la nube
