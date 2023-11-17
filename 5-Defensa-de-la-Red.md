@@ -790,14 +790,131 @@ Contenidos Módulo 8: Criptografía
 8.6 Las autoridades y el sistema de confianza de PKI
 8.7 Aplicaciones e impactos de la Criptografía
 8.8 Resumen
+```
+## 8.1 Confidencialidad 
 
- * 8.1 Confidencialidad 
-      * Confidencialidad de los datos
-      * Cifrado simétrico
-      * Cifrado Asimétrico
-      * Cifrado Asimétrico - Confidencialidad     * 
-      * Cifrado Asimétrico - Autenticación
-      * Cifrado Asimétrico - Integridad
+* Confidencialidad de los datos
+
+Hay dos clases de encriptación utilizadas para proporcionar confidencialidad a los datos:
+   * simétrica -> DES - AES - RC - SEAL
+   * asimétrica -> RSA - PKI (Public key infraestructure)
+
+Diferencias entre encriptado simétrico y asimétrico.
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/4201d154-87cb-4235-a443-e94bd918b42c)
+
+
+
+###  CIFRADO SIMÉTRICO
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/d1528cf3-c442-454b-bc93-068833482358)
+
+```
+   * utilizan la misma clave precompartida para encriptar y desencriptar datos
+   * Emisor y receptor conocen la clave
+   * suelen utilizarse con el tráfico de VPN
+   * Las claves de encriptación tienen entre 112 bits y 256 bits. Se recomienda mínimo 128bits.
+   * Se clasifican como  -->  
+      * Cifrados por Bloques --> DES - 3DES - AES --> transforman un bloque de texto plano de longitud fija en un bloque común de texto cifrado de 64 ó 128 bits. Incluyen (DES = bloque de 64 bits) y (AES = Bloque de 128 bits.) Es un Cifrado más lento
+      * Cifrados de Flujo --> RC- SEAL . Encriptan el texto plano byte por byte, o bit por bit. Más rápido que el cifrado por bloques. Tipos ( RC4 y A5 ) Utilizados para encriptar comunicaciones de telefonía celular GSM
+
+Ejemplo de uso: Entre Alice y Bob 
+
+Alice escribe un mensaje privado y lo coloca en una caja pequeña que cierra con el candado y su clave. Le envía la caja a Bob. El mensaje está seguro dentro de la caja mientras esta recorre el camino del sistema de oficina postal. Cuando Bob recibe la caja, usa la clave para abrir el candado y recuperar el mensaje. Bob puede utilizar la misma caja y el mismo candado para enviar una respuesta secreta a Alice. 
+
+
+
+Algoritmos de cifrado simétrico | Descripción
+
+* (DES) Data Encription Standar | Se trata de un algoritmo de cifrado simétrico heredado. Utiliza una longitud de clave corta que lo hace inseguro para la mayoría de los usos actuales.
+* 3DES | repite el proceso del algoritmo DES tres veces. está previsto que se retire en 2023. 
+* (AES) Advanced Encryption Standar | AES with a key size of 128, 192, and 256 bits
+* (SEAL) Software Optimized Encryption Algorithm | más rápido que AES. clave de cifrado de 160 bits 
+* (RC) Rivest ciphers |  RC4 se utilizaba para asegurar el tráfico web es inseguro. 
+```
+
+
+### CIFRADO ASIMÉTRICO
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/758763f6-72dc-4ff5-9576-e950d0735284)
+
+```
+    * Llamados algoritmos de claves públicas
+    * Claves encriptar y desencriptar Diferentes
+    * No es posible calcular la clave de desencriptación a partir de la clave de encriptación, y viceversa
+    * Utilizan una clave pública y una privada. Ambas claves son capaces de encriptar, pero se requiere la clave complementaria para la desencriptación
+    * Logran confidencialidad y autenticidad
+    * Longitudes de claves entre 512 y 4096 bits. >=2048 Confiables y <=1024 Inseguras
+    * Uso en  -->  firmas digitales y el intercambio de claves.
+    * Protocolos que usan Cifrado Asimétrico: 
+        * Internet Key Exchange IKE --> uso VPN con IPsec
+        * Secure Socket Layer (SSL) - Ahora se implementa como el estándar IETF Transport Layer Security (TLS).
+        * Secure Shell (SSH) - Este protocolo proporciona una conexión segura de acceso remoto a los dispositivos de red
+        * Pretty Good Privacy (PGP) - Este programa informático proporciona privacidad y autenticación criptográfica.
+    * Tipos: 
+        * Diffie - Helman | Longitud clave (512,1024,20048,3072,4096)
+        * DSS y DSA       | Longitud clave (512 - 1024)   | uso en Firmas digitales
+        * RSA             | Longitud clave (512 - 2048)   | uso en Firmas y además encripta, usado en protocolos de comercio eléctronico
+        * ElGamal         | Longitud clave (512 - 1024)
+        * Curva Eliptica  | Longitud clave (224 o superior)
+```
+
+
+### Cifrado Asimétrico - Confidencialidad   
+
+Clave Pública (Encriptar) + Clave Privada (Desencriptar) = Confidencialidad
+
+Ejemplo de Uso en Alice y Bob:
+
+* Paso 1 Alice adquiere la clave pública de Bob
+* Paso 2 Alice utiliza la clave pública 
+* Paso 3 Bob desencripta el mensaje utilizando su clave privada
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/a328f074-03b8-4552-b3f4-a3274e4d7a74)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/5aa80731-f560-4f4e-b5d0-f3826180167f)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/cf59910a-51a7-4e9a-803c-bdeef7fbfdf7)
+
+  
+### Cifrado Asimétrico - Autenticación
+
+Clave privada (Encriptar) + Clave pública (Desencriptar)=Autenticación
+
+Ejemplo de Uso en Alice y Bob: para proporcionar autenticación al intercambio de datos 
+
+* Paso 1 Alice utiliza su clave Privada
+* Paso 2 Bob soliicta la clave pública de Alice
+* Paso 3 Bob desencripta el mensaje utilizando su clave pública
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/d8eb8e75-7b42-48fd-b698-491b5d5b1750)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/e304e1fc-86f7-4e49-a87e-0c4b48cf1bee)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/3c35aaad-995d-4fe6-b93f-ea3f2e668c5e)
+
+
+### Cifrado Asimétrico - Integridad
+
+Combinar los dos procesos de cifrado asimétrico proporciona confidencialidad, autenticación e integridad de los mensajes.
+
+* Paso 1 Alice utiliza la clave pública de Bob
+* Paso 2 Alice Encripta un Hash con su clave Privada
+* Paso 3 Bob utiliza la clave pública para desencriptar el Hash
+* Paso 4 Bob utiliza su clave Privada para desencriptar el mensaje
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/083b86cf-76b1-4967-9b6b-5f92828569f0)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/a32726de-d9b4-4fa7-b02f-2cc0d41a46e5)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/d86e88a5-13de-43e4-998d-fb8efbba6d02)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/886024f3-a887-4b4d-b4b6-f58f9b6bd8c5)
+
+
+
+
+
       * Diffie-Helman
       * Laboratorio - Uso de algoritmos de cifrado clásicos y modernos
       * Laboratorio - Cifrar y descifrar datos con OpenSSL
