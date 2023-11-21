@@ -894,7 +894,7 @@ Ejemplo de Uso en Alice y Bob: para proporcionar autenticación al intercambio d
 ![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/3c35aaad-995d-4fe6-b93f-ea3f2e668c5e)
 
 
-### Cifrado Asimétrico - Integridad
+### Cifrado Asimétrico - Integridad mediante uso de Hashes
 
 Combinar los dos procesos de cifrado asimétrico proporciona confidencialidad, autenticación e integridad de los mensajes.
 
@@ -911,11 +911,64 @@ Combinar los dos procesos de cifrado asimétrico proporciona confidencialidad, a
 
 ![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/886024f3-a887-4b4d-b4b6-f58f9b6bd8c5)
 
+### Diffie-Helman 
+
+Diffie-Hellman (DH) es un algoritmo matemático asimétrico que permite que dos computadoras generen un secreto compartido idéntico sin antes haberse comunicado. El emisor y el receptor nunca intercambian realmente la nueva clave compartida.
+
+Casos de uso:
+
+*  VPN con IPsec
+*  SSH
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/c519bc30-41c9-4127-9c04-655f5344106a)
+
+grupos de DH diferentes para determinar la solidez de la clave que se utiliza en el proceso de acuerdo de clave.
+
+* DH Grupo 1: 768 bits
+* DH Grupo 2: 1024 bits
+* DH Grupo 5: 1536 bits
+* DH Grupo 14: 2048 bits
+* DH Grupo 15: 3072 bits
+* DH Grupo 16: 4096 bits
+
+Nota: Un acuerdo de clave de DH también puede estar basado en la criptografía de curva elíptica. Los grupos de DH 19, 20 y 24, los cuales están basados en la criptografía de curva elíptica, son compatibles con el software Cisco IOS.
+
+Punto Negativo: 
+
+* los sistemas de clave asimétrica son extremadamente lentos para cualquier tipo de encriptación masiva
+
+### Video - Criptografia - Uso herramienta de generación de Hashes para la comprobación de la integridad de los archivos.
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/f9b66958-e7df-4463-bbfd-538e328069d5)
+
+
+
+1- Generar Hash de archivos secretos. En el video vemos como a través del programa QuickHash seleccionamos una carpeta al alzar y nos genera un Hash de cada uno de los archivos que contiene. Con ello comprobaremos que cuando movemos nuestros archivos de un lugar a otro de estos archivos, sabremos que no han sido modificados, usando la integridad y Hashing. 
+PAra ello usa un programa de codigo abierto conocido como 7-zip.
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/7db0d316-4f35-4d6d-9992-c0577577b0b7)
+
+![image](https://github.com/amgomar/Analista-de-Ciberseguridad/assets/108897474/48e9d93d-5cb5-4088-ae95-00c696f7d666)
+
+2- Encriptar archivos --> Ponemos un nombre y una password y esto cifrará y descifrara los archivos seleccionados, ahora estos archivos están cifrados y ya estan listo para enviarlos a un destinatario si fuese necesario
+
+3. El destinatario tendría que descrifrarlos con la misma contraseña que se han cifrado.
+
+4. Una vez descifrados volveríamos a verificar los hashes para comprobar la integridad de los archivos de que no han sido alterados.
+
+
+### Video _ Utilizar algoritmos de encriptación clásicos y modernos
+
+Usamos la herramient de --> jcryptool
 
 
 
 
-      * Diffie-Helman
+
+
+
+
+
       * Laboratorio - Uso de algoritmos de cifrado clásicos y modernos
       * Laboratorio - Cifrar y descifrar datos con OpenSSL
       * Laboratorio - Examinar Telnet y SSH en Wiresark
