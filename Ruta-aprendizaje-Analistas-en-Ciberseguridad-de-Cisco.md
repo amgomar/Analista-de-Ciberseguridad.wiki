@@ -4,6 +4,8 @@ Esta wiki contiene la Ruta de Aprendizaje pasar ser  Analista en Ciberseguridad.
 
 https://skillsforall.com/es/career-path/cybersecurity?courseLang=es-XL
 
+Maquinas virtuales para el curso https://skillsforall.com/resources/lab-downloads?courseLang=en-US
+
 # Índice de contenidos
 ***
 * 1 Introducción a la Ciberseguridad
