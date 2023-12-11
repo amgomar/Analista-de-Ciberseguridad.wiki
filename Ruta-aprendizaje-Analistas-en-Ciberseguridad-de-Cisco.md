@@ -33,7 +33,41 @@ Maquinas virtuales para el curso https://skillsforall.com/resources/lab-download
 
 # 4 Seguridad en Terminales
 ***
-
+* Modulo 1 Amenazas, vulnerabilidades y ataques a la ciberseguridad
+* Modulo 2 Proteccion de la Red
+* Modulo 3 Ataque a los fundamentos 
+    * estructura encabezados IPV4 y 6, 
+    * Vulnerabilidades de IP, TCP y UDP
+* Modulo 4 Atacando a lo que hacemos 
+   * Vulnerabilidades al  servicio IP, 
+   * Vulnerabilidades a las aplicaciones a la red 
+   * medidas de mitigación
+* Modulo 5 Comunicación de red inalámbrica 
+   * Como se conectan los dispo. a la red, 
+   * amenazas WAN,    +
+   * solucionar problemas de conexión
+* Modulo 6 Infraestructura de seguridad de redes 
+   * Dispositivos de seguridad: Firewall- IDS- IPS_ Proxy 
+   * Servicios de seguridad (ACL - SNMP- Netflow - Syslog - NTP - servidores AAA - VPN)
+* Modulo 7 El sistema operativo Windows
+   * Arquitectura y opreaciones de windows
+   * Config y monitoreo de windows
+   * Seguridad de windows
+* Modulo 8 Descripción general de Linux 
+   * Shell y comandos básicos
+   * servicios y puertos
+   * Administra servicios
+   * Instalación paquetes y ejecución de aplicaciones
+* Modulo 9 Protección de terminales
+   * Defensa de sistemas y terminales (
+   * Proteccion anti malware
+   * IDS y HIDS Prevencion de intrusiones basaas en Hosts
+   * Seguridad aplicaciones (sandbox, lista appp permitidas 
+* Modulo 10 Principios, practicas y procesos de ciberseguridad
+   * Triada CID Dimensiones de seguridad
+   * Estado de los datos
+   * Contramedidas de ciberseguridad
+      
 
 # Curso 5. Defensa de la Red
 
